@@ -1,160 +1,191 @@
-# Sylvain-Meili-l-intégral-de-sa-poésie
-Toute sa poésie en français et project in english later
 
-L’intégral de poésie  
+L'intégrale de poésie  
 
 Les 75 poèmes codés du multivers  
 Les 59 holorimes du ninja  
 Les poèmes libres  
 
-Présentation  
+**Présentation**  
 
 Mon nom en chinois est : Sēnlín Shuài Méilǐ (森林 帅 梅里).  
-Sēnlín Shuài Méilǐ en numérologie des lettres :  
 73+58+48= 179 :1+7+9=17 (chine), 1+7=8.  
-2 fois le S du dragon forment le 8, M=3 (8 séparé en deux).  
-La signification de mon nom et de mon prénom est beauté de la forêt (88). Forêt belle (森林 美丽) en chinois, c’est sēnlín měilì (en pinyin). Shuài (帅) veut aussi dire beau. M comme la montagne Meili (梅里, méilǐ) dans la province du Yunnan en Chine.  
+
+2 fois le S du dragon forment le **8**, M=**3** (8 séparé en deux).  
+La signification de mon nom et de mon prénom est beauté de la forêt (**88** : proverbe forêt). Forêt belle (森林 美丽) en chinois, c’est sēnlín měilì (en pinyin). Shuài (帅) veut aussi dire beau. M comme la montagne Meili (梅里, méilǐ) dans la province du Yunnan en Chine.   
 Shù (树) veut dire arbre, ài (爱), c’est aimer.  
 Sēnměi Shuài (森美 帅:forêt agréable, beau) est mon nom en version courte pour abréger.  
 
 Je suis un esthète passionné de philosophie, poésie, nature, Kung-fu et de beaucoup d’autres choses…  
 
-Les 75 poèmes codés du multivers
-23 poèmes sacrés 
+**Les 75 poèmes codés du multivers**  
+**23 poèmes sacrés**  
 
-Poème n°22
-Métaphore du cycle de la vie 
+Poème n°22  
+**Métaphore du cycle de la vie**  
 
-Reprise de mots de tous les titres des poèmes n°1 à 14 qui forment un poème d’introduction.
+Reprise de mots de tous les titres des poèmes n°1 à 14 qui forment un poème d’introduction.  
 
-Telle une rivière qui commence son chemin de vie, nous franchissons les chutes et nous nous relevons pour être dans l’eau la plus pure comme la truite. 
-Nous aspirons à être beau comme un chat.
-Nous imaginons la beauté absolue dans ce pays pour construire à côté d’une forêt où l’on se laisse aller à ses songes une belle vie comme un jardin de la qualité d’un empereur.
-Après la rencontre victorieuse, nous construisons fidèlement le dessin du paradis et faisons place à la nouvelle génération avec les meilleures recettes de l’éducation pour passer de bonnes journées ensemble, puis nous sortons de ce corps pour un corps plus léger et nous atteignons une des dimensions de l’au-delà.
+Telle une rivière qui commence son chemin de vie, nous franchissons les chutes et nous nous relevons pour être dans l’eau la plus pure comme la truite.  
+Nous aspirons à être beau comme un chat.  
+Nous imaginons la beauté absolue dans ce pays pour construire à côté d’une forêt où l’on se laisse aller à ses songes une belle vie comme un jardin de la qualité d’un empereur.  
+Après la rencontre victorieuse, nous construisons fidèlement le dessin du paradis et faisons place à la nouvelle génération avec les meilleures recettes de l’éducation pour passer de bonnes journées ensemble, puis nous sortons de ce corps pour un corps plus léger et nous atteignons une des dimensions de l’au-delà.  
 
-Tous les chiffres correspondent à l’idée de chaque poème.
-Certains poèmes sont associés à la somme des lettres en numérologie à partir de l’ordre alphabétique.
+Tous les chiffres correspondent à l’idée de chaque poème.  
+Certains poèmes sont associés à la somme des lettres en numérologie à partir de l’ordre alphabétique.  
 
 
-1 : Ma petite rivière (2020)  
-2 : Belles chutes d’eau (2020)  
-3 : La truite fario (2019)  
-4 : Le chat parfait (2019), 4.  
-5 : La beauté asiatique (2019), 169.  
+**1 : Ma petite rivière** (2020)  
+**2 : Belles chutes d’eau** (2020)  
+**3 : La truite fario** (2019)  
+**4 : Le chat parfait** (2019), 4.  
+**5 : La beauté asiatique** (2019), 169.  
 Ce poème s’applique à des chinoises, japonaises, coréennes, vietnamiennes, thaïlandaises… Applicable aussi pour d’autres races.  
-6 : Forêt impériale (2020), 8.  
-7 : Songes des huit dragons du jardin de l’empereur (2019), 5.  
+**6 : Forêt impériale** (2020), 8.  
+**7 : Songes des huit dragons du jardin de l’empereur** (2019), 5.  
 Huit dragons qui symbolisent aussi le pays.  
-8 : 383 Le jardin parfait ne peut se séparer de sa montagne (2014), Huitième poème en proverbe.  
+**8 : 383 Le jardin parfait ne peut se séparer de sa montagne** (2014), Huitième poème en proverbe.  
 Étant passionné de nature, j’ai longtemps imaginé à quoi ressemble le jardin idéal, en espérant que ça pourra servir aux paysagistes, je vous donne un aperçu d’un beau jardin de style surtout chinois en poème.  
 Cela peut aussi s’élargir à une vallée dans la montagne.    
-9 : Empereur pour princesse ? (2020), princesse = 108.  
-10 : La victoire retrouvée (2020)  
-11 : Joute de poèmes de deux fidèles (2020)  
-12 : Éducation (2019)  
-13 : Une journée idéale en famille (2019)  
-14 : La mort, le renouveau dans l’au-delà et les 4 saisons (2019)  
-15 : Poème d’un empereur à sa déesse (2020)  
-16 : Poème d’une déesse à son empereur (2020)  
-17 : Divine Chine (2020), 63+39 : pile+face =33 et 69.  
-18 : Le Kung-fu légendaire (2020), 177=15= un dragon.  
-19 : Divin Japon (06/06/2021)  
-20 : Divine Corée (11-12/06/2021)  
-21 : Divine France (16/06/2021), 120 : inversé 021.  
-22 : Métaphore du cycle de la vie (2020), poème caché.  
-23 : Divin Vietnam (22-23/02/2022)  
+**9 : Empereur pour princesse ?** (2020), princesse = 108.  
+**10 : La victoire retrouvée** (2020)  
+**11 : Joute de poèmes de deux fidèles** (2020)  
+**12 : Éducation** (2019)  
+**13 : Une journée idéale en famille** (2019)  
+**14 : La mort, le renouveau dans l’au-delà et les 4 saisons** (2019)  
+**15 : Poème d’un empereur à sa déesse** (2020)  
+**16 : Poème d’une déesse à son empereur** (2020)  
+**17 : Divine Chine** (2020), 63+39 : pile+face =33 et 69.  
+**18 : Le Kung-fu légendaire** (2020), 177=15= un dragon.  
+**19 : Divin Japon** (06/06/2021)  
+**20 : Divine Corée** (11-12/06/2021)  
+**21 : Divine France** (16/06/2021), 120 : inversé 021.  
+**22 : Métaphore du cycle de la vie** (2020), poème caché.  
+**23 : Divin Vietnam** (22-23/02/2022)  
 
-10 ultimes poèmes  
-24 : L’épicéa impérial dans son pré (09/11/2022), 2+4=6 (fusion de F et o de forêt).  
-25 : Noël sous la neige (02/07/2023), 25 = jour de Noël.  
-26 : Bambou impérial (13/11/2022), 2+6=8 (le bambou ressemble à un arbre).  
-27 : Promenade avec sa divine (17/11/2022, poème en chanson), à 2, ils ont de la chance : 7.  
-28 : Partenaires de vie (19/11/2022, poème en chanson), 2 personnes, 8 : chiffre d’union.  
-29 : Les jolis oiseaux du village (13/07/2023), 2 ailes (9) de l’oiseau.  
-30 : La maison en pierres (13/07/2023), 3 types de maison naturelle de faible solidité : (terre, paille, bois), naturelle de haute solidité : (pierres, rochers), artificielle : (brique, parpaing, ciment, acier), et 0 est le jardin.  
-31 : Cueillir la beauté des saisons : printemps, été, automne, hiver   
+**Réflexions philosophiques** :  
+<ins>L’artificialisation et la privatisation de la nature</ins> 294  
+<ins>La bêtise au bord de l’eau et dans le jardin</ins> 327  
+<ins>Le jardin impérial</ins> 382  
+<ins>Éducation utopique</ins> : les essentiels, les facultatif. 700   
+<ins>Imagination d’un paradis</ins> : (C’est subjectif). 777   
+<ins>Déterminer le meilleur philosophe ou livre de philosophie</ins> 789  
+<ins>Les arbres</ins> 872  
+<ins>La méthode abdos tout terrain</ins> (maigrir) 890  
+<ins>Les rêves</ins> 916  
+<ins>Vaisseau spatial anti gravité</ins> 988  
+Aussi d’autres réflexions avec les numéros à découvrir…  
+
+**Derniers proverbes français inédits**  
+(La suite de 777, 1ère parution partielle le 08/08/2021)  
+
+**112 proverbes d’amour et drôles inédits**  
+(1ère parution le 21/11/2017)  
+
+**Quiz : 100 proverbes du monde, chinois et français**   
+(1ère parution le 01/04/2019)  
+
+**La montagne de proverbes**  
+(1112 proverbes de 2004 à 2021 qui forment la montagne de proverbes).  
+
+**10 ultimes poèmes**  
+**24 : L’épicéa impérial dans son pré** (09/11/2022), 2+4=6 (fusion de F et o de forêt).  
+**25 : Noël sous la neige** (02/07/2023), 25 = jour de Noël.  
+**26 : Bambou impérial (13/11/2022)**, 2+6=8 (le bambou ressemble à un arbre).  
+**27 : Promenade avec sa divine (17/11/2022**, poème en chanson), à 2, ils ont de la chance : 7.  
+**28 : Partenaires de vie** (19/11/2022, poème en chanson), 2 personnes, 8 : chiffre d’union.  
+**29 : Les jolis oiseaux du village** (13/07/2023), 2 ailes (9) de l’oiseau.  
+**30 : La maison en pierres** (13/07/2023), 3 types de maison, <ins>naturelle de faible solidité</ins> : (terre, paille, bois), <ins>naturelle de haute solidité</ins> : (pierres, rochers), <ins>artificielle</ins> : (brique, parpaing, ciment, acier), et 0 est le jardin.  
+**31 : Cueillir la beauté des saisons : printemps, été, automne, hiver**   
 (12/07/ 2023), 3 et 1=4 saisons.  
-32 : L’eau vivante  (16/07/2023), 777, 3+2=5 : l’eau tourne en s’écoulant dans les cours d’eau.  
-33 : L’empereur Sylvain (03/11//2022), 33 = maître/empereur de soi-même reconnecté à la source dans la théorie ou accomplissement.  
+**32 : L’eau vivante**  (16/07/2023), 777, 3+2=5 : l’eau tourne en s’écoulant dans les cours d’eau.  
+**33 : L’empereur Sylvain** (03/11//2022), 33 = maître/empereur de soi-même reconnecté à la source dans la théorie ou accomplissement.  
 
-Poèmes chansons  
-34 : Le duo des merveilles : (28/09/2023), poème bonus du paradis, 2+8+9+2+2+3=28), 3+4=7 (paradis).  
-35 : L’or impérial (07/06/2024), 3+5=8 (infini).  
-36 : Le dragon Chinois (07/06/2024), 3+6=9 (l’empereur et les 8 dragons), poème écrit du point de vue d’un empereur Chinois (représenté plus tard par un président).  
-37 : Hymne de  la victoire de la Terre, Libertés d’un monde meilleur : (07/06/2024), 3+7=10 (victoire).   
-38 : Vacances utopiques au jardin (12/10/2024), on retrouve le 3 et le 8 du poème sur le jardin.  
-39 : Le monde fantastique enchanté (19/12/2024), 3x3=9 : fin de cycle, 1+9+1+2+2+2+4=21 : aimer toi.   
-40 : La beauté magique : 03/02/2025, 4 (carré de la maison dans 0 qui est l’espace autour comme la montagne qui l’entoure), 140 (40 du numéro du poème) et 1+4=5 : dragon femme.   
-41 : Nos amis de l’univers (fini le 01/11/2025), 219 (2+1+9=12 : 12 planètes hypothétiques d’un système solaire), 21 et 9 sont aimer toi dans le cycle complet qui est 9, 4+1=5 : unir les dragons de l’univers.  
-42 : Les  facettes de la poésie (fini le 01/11/2025), 4+2=6 facettes du dé (l’univers est jeu de dé ou la combinaison des dés infinis sont la variante de nouvelles facettes), 206 (2+6=8 infini de la poésie).  
-43 : L’exploration cosmique (01/11/2025), 7 : chiffre de dieu.  
-44 : L’infini cercle de la vie (08/11/2025), 8 : infini, double du cycle du poème 22 en plus grand (microcycle et macrocycle ici).  
-45 : L’empereur de chine au paradis central (09/11/2025),  4+5=9 : empereur, fin cycle.  
-46 : Le spectacle alchimique impérial (10/11/2025), 4+6=10 : victoire, 282 : 2+8+2=12.  
+**9 pas avant le passage de l’au-delà**  
 
-Cycle de la dynastie Song  
-47 : Le jardin impérial Genyue (12/11/2025), (prose et 12 rimes suivies) 4+7=11, 238 (2 : couple de tout ce qui existe, 233 : 3+3+2=8, 3 et 8 du jardin).  
-48 : Education de la famille (11/11/2025), (anaphore) 4+8=12 (3), 172, 1+7+2=10.  
-49 : Vacance des enfants à la fête des sports du lac Jinming (14/11/2025), (prose) 4+9=13 (4 : famille), 5 : dragon, double dragon fusionné : 8, 4+5+8=17 (chine).  
-50 : Rocher dragon et fleurs de pierres (11/11/2025), (rimes suivies) 5, 331.  
-51 : 18 sports et jeux chinois (15/11/2025), 5+1=6 faces du jeu de dé. 18+269=287=17 divine chine=8. Double rime : mot du sport rime avec le dernier mot de la phrase, introduction et fin avec rimes suivies.  
-52 : Divine chine impériale (12/11/2025), (rimes suivies) 5+2=7 (7 de divine chine) 63+39+88=190, 1+9=10.  
-53 : La forêt impériale des pics Song (12/11/2025), (rimes suivies) 5+3=8 : forme de l’arbre et racines, 295 : union, impériale, dragon.  
-54 : Empereur Huizong (11/11/2025), (acrostiche) 5+4=9 (empereur), 201.  
-55 : Double dragon (13/11/2025), (anaphore) 5+5=10 victoire en musique, 5 : les 2 dragons (femme et homme), 59+59=118=10.  
+**Le Meilisme**   
+<ins>Synthèse 1121 proverbes</ins> : (29/05/2024), 2+9+5+2+2+4=24, 21 devises dont la principale.  
+<ins>Le logo du Meilisme</ins> (Symbole).  
 
-Cycle des inventions  
-56 : Le bien et le mal (27/02/2026), 6+5=11 : bien et mal.  
-57 : Le temps (27/02/2026), 7+5=12 : les 12 heures de l’horloge.  
-Invention de : La poésie montagne avec ses  versants.  
+**Épilogue**  
+
+**Poèmes chansons**  
+**34 : Le duo des merveilles** : (<ins>28</ins>/09/2023), poème bonus du paradis, 2+8+9+2+2+3=<ins>28</ins>), 3+4=7 (paradis).  
+**35 : L’or impérial** (07/06/2024), 3+5=8 (infini).  
+**36 : Le dragon Chinois** (07/06/2024), 3+6=9 (l’empereur et les 8 dragons), poème écrit du point de vue d’un empereur Chinois (représenté plus tard par un président).  
+**37 : Hymne de  la victoire de la Terre, Libertés d’un monde meilleur** : (07/06/2024), 3+7=10 (victoire).   
+**38 : Vacances utopiques au jardin** (12/10/2024), on retrouve le 3 et le 8 du poème sur le jardin.  
+**39 : Le monde fantastique enchanté** (19/12/2024), 3x3=9 : fin de cycle, 1+9+1+2+2+2+4=21 : aimer toi.   
+**40 : La beauté magique** : 03/02/2025, 4 (carré de la maison dans 0 qui est l’espace autour comme la montagne qui l’entoure), 140 (40 du numéro du poème) et 1+4=5 : dragon femme.   
+**41 : Nos amis de l’univers** (fini le 01/11/2025), 219 (2+1+9=12 : 12 planètes hypothétiques d’un système solaire), 21 et 9 sont aimer toi dans le cycle complet qui est 9, 4+1=5 : unir les dragons de l’univers.  
+**42 : Les  facettes de la poésie** (fini le 01/11/2025), 4+2=6 facettes du dé (l’univers est jeu de dé ou la combinaison des dés infinis sont la variante de nouvelles facettes), 206 (2+6=8 infini de la poésie).  
+**43 : L’exploration cosmique** (01/11/2025), 7 : chiffre de dieu.  
+**44 : L’infini cercle de la vie** (08/11/2025), 8 : infini, double du cycle du poème 22 en plus grand (microcycle et macrocycle ici).  
+**45 : L’empereur de chine au paradis central** (09/11/2025),  4+5=9 : empereur, fin cycle.  
+**46 : Le spectacle alchimique impérial** (10/11/2025), 4+6=10 : victoire, 282 : 2+8+2=12.  
+
+**Cycle de la dynastie Song**  
+**47 : Le jardin impérial Genyue** (12/11/2025), (prose et 12 rimes suivies) 4+7=11, 238 (2 : couple de tout ce qui existe, 233 : 3+3+2=8, 3 et 8 du jardin).  
+**48 : Education de la famille** (11/11/2025), (anaphore) 4+8=12 (3), 172, 1+7+2=10.  
+**49 : Vacance des enfants à la fête des sports du lac Jinming** (14/11/2025), (prose) 4+9=13 (4 : famille), 5 : dragon, double dragon fusionné : 8, 4+5+8=17 (chine).  
+**50 : Rocher dragon et fleurs de pierres** (11/11/2025), (rimes suivies) 5, 331.  
+**51 : 18 sports et jeux chinois** (15/11/2025), 5+1=6 faces du jeu de dé. 18+269=287=17 divine chine=8. Double rime : mot du sport rime avec le dernier mot de la phrase, introduction et fin avec rimes suivies.  
+**52 : Divine chine impériale** (12/11/2025), (rimes suivies) 5+2=7 (7 de divine chine) 63+39+88=190, 1+9=10.  
+**53 : La forêt impériale des pics Song** (12/11/2025), (rimes suivies) 5+3=8 : forme de l’arbre et racines, 295 : union, impériale, dragon.  
+**54 : Empereur Huizong** (11/11/2025), (acrostiche) 5+4=9 (empereur), 201.  
+**55 : Double dragon** (13/11/2025), (anaphore) 5+5=10 victoire en musique, 5 : les 2 dragons (femme et homme), 59+59=118=10.  
+
+**Cycle des inventions**  
+**56 : Le bien et le mal** (27/02/2026), 6+5=11 : bien et mal.  
+**57 : Le temps** (27/02/2026), 7+5=12 : les 12 heures de l’horloge.  
+Invention de : <ins>La poésie montagne</ins> avec ses  versants.  
 Versant plus proportionnel et plus haut du côté du bien que du côté du mal. 
-58 : La vie (20/02/2026), 8+5=13, 1+3=4 : famille de vie à 4.  
-Invention de : La poésie de l’ascension : forme croissante avec des phrases séparées de plus en plus longues.  
-Invention de : La triple rime de l’union : 3, 1, 3, 1, 3 dans ce poème.  
-59 : Chemin métaphorique (23/02/2026), 9+5=14, 1+4=5 : comme un chemin qui tourne.  
-60 : Toupie éternelle et Miss Gatling (mon arme de pétales) (07/02/2026), 7+2+2+2+6=19=10 : victoire. 6+0=6 : 6 faces du dé de jeu au bâton et à la Gatling.
+**58 : La vie** (20/02/2026), 8+5=13, 1+3=4 : famille de vie à 4.  
+Invention de : <ins>La poésie de l’ascension</ins> : forme croissante avec des phrases séparées de plus en plus longues.  
+Invention de : <ins>La triple rime de l’union</ins> : 3, 1, 3, 1, 3 dans ce poème.  
+**59 : Chemin métaphorique** (23/02/2026), 9+5=14, 1+4=5 : comme un chemin qui tourne.  
+**60 : Toupie éternelle et Miss Gatling** (mon arme de pétales) (07/02/2026), 7+2+2+2+6=19=10 : victoire. 6+0=6 : 6 faces du dé de jeu au bâton et à la Gatling.
 18 lignes (poème 18 avec Kung-fu).  
-61 : Le bonsaï impérial (25/05/2026).   
-Invention de : La rime de la vie : 1, 2, 3, 2, 1, 2, 3, 2, 1. 6+1=7 : Dieu ou univers symbolisé comme un bonsaï.  
-62 : Spéciale chanson (02/02/2026), 2+2+2+2+6=14 comme les 14 
+**61 : Le bonsaï impérial** (25/05/2026).   
+Invention de : <ins>La rime de la vie</ins> : 1, 2, 3, 2, 1, 2, 3, 2, 1. 6+1=7 : Dieu ou univers symbolisé comme un bonsaï.  
+**62 : Spéciale chanson** (02/02/2026), 2+2+2+2+6=14 comme les 14 
 lignes. 6+2=8 : la vie doit être une chanson infinie.  
-63 : La patineuse artistique (21/02/2026).   
-Invention de : La triple rime de l’union inversée : 1, 3, 1, 3, 1, 3, 1, 3, 1. 6+3=9 : impératrice sur la glace.  
-64 : Descente en devinette (27/02/2026), 6+4=10 : perfection pour l’eau.  
-Invention de : La poésie de la descente.  
-65 : La vallée qui joue (27/02/2026), 6+5=11 : les 2 versants de la vallée.  
-Invention de : La poésie de la vallée.  
-66 : Le parc d’attraction (16/03/2026), 1+6+3+2+2+6=20 : double victoire comme les 2 V du W (idée du W trouvée le 15 mars).  
-Invention de : La poésie du W (phrase longues qui se raccourcissent puis s’allongent 2 fois), 6+6=12 (12 heures de jeu).  
+**63 : La patineuse artistique** (21/02/2026).   
+Invention de : <ins>La triple rime de l’union inversée</ins> : 1, 3, 1, 3, 1, 3, 1, 3, 1. 6+3=9 : impératrice sur la glace.  
+**64 : Descente en devinette** (27/02/2026), 6+4=10 : perfection pour l’eau.  
+Invention de : <ins>La poésie de la descente</ins>.  
+**65 : La vallée qui joue** (27/02/2026), 6+5=11 : les 2 versants de la vallée.  
+Invention de : <ins>La poésie de la vallée</ins>.  
+**66 : Le parc d’attraction** (16/03/2026), 1+6+3+2+2+6=20 : double victoire comme les 2 V du W (idée du W trouvée le 15 mars).  
+Invention de : <ins>La poésie du W</ins> (phrase longues qui se raccourcissent puis s’allongent 2 fois), 6+6=12 (12 heures de jeu).  
 46 lignes, 4 : famille, 6 : jeu.  
-67 : L’union mutuelle (15/03/2026), 1+5+3+2+2+6=19, 1+9=10 : victoire.  
-Invention de : La poésie du M (version miroir), (union au milieu des 2 bâtons et des 2 patins), 6+7=13, 1+3=4 : homme + bâtons et femme + patins. 3 phases : 11 (la personne et ses arts), (5 le chemin) et 1 l’union.  
+**67 : L’union mutuelle** (15/03/2026), 1+5+3+2+2+6=19, 1+9=10 : victoire.  
+Invention de : <ins>La poésie du M</ins> (version miroir), (union au milieu des 2 bâtons et des 2 patins), 6+7=13, 1+3=4 : homme + bâtons et femme + patins. 3 phases : 11 (la personne et ses arts), (5 le chemin) et 1 l’union.  
 M comme aime, (M=13, 3+1=4), aime=28 (2 à l’infini), 2+8=10 (victoire), 1.  
 A lire à partir du début et de la fin vers le centre ou en alternant une phrase de début et une phrase de fin vers le centre.  
 33 lignes : maîtrise, accomplissement.  
-68 : L’arbre ancestral (29/03/2026), 6+8=14 : 1 (tronc central), 4 (les 4 directions).  
-Invention de : La poésie du N.  
-69 : Du rêve à la contemplation (28/03/2026), 69 = femme et homme.  
-Invention de : La poésie du И inversé.  
-70 : Sylvain le sacré (04/05/2026), holorimes, 7 : chiffre du divin.  
-71 : Merveilleux bonheur (30/03/2026), centon sans le titre + ajouts, 7+1=8 : bonheur (amour) infini qui tient l’univers.  
-72 : Le polymathe magique (11/05/2026), 7+2=9 lignes du poème. Record du monde de complexité poétique.  
-Invention de : Poème des 12 contraintes des 7 dragons d’or combinés.   
+**68 : L’arbre ancestral** (29/03/2026), 6+8=14 : 1 (tronc central), 4 (les 4 directions).  
+Invention de : <ins>La poésie du N</ins>.  
+**69 : Du rêve à la contemplation** (28/03/2026), 69 = femme et homme.  
+Invention de : <ins>La poésie du И inversé</ins>.  
+**70 : Sylvain le sacré** (04/05/2026), holorimes, 7 : chiffre du divin.  
+**71 : Merveilleux bonheur** (30/03/2026), centon sans le titre + ajouts, 7+1=8 : bonheur (amour) infini qui tient l’univers.  
+**72 : Le polymathe magique** (11/05/2026), 7+2=9 lignes du poème. <ins>**Record du monde de complexité poétique**</ins>.  
+Invention de : <ins>Poème des 12 contraintes des 7 dragons d’or combinés</ins>.   
 7 types de contraintes sur 12 dont un dragon à 6 étoiles.   
 Règles : 	  
 Moins de 10 lignes, 9.  
 468 lettres maximales autorisées, soit 52 lettres par ligne en moyenne, ici : 465 : 61+49+51+43+38+48+54+57+64=465.  
 4+6+8=18, 1+8=9 : chiffre de l’empereur.  
 2 poèmes en 1, plus 1 poème entier de plus avec son nouveau titre.   
-73 : L’origami de la patineuse (10/05/2026), 7+3=10 : victoire de la patineuse.  
-Invention de : Poème des 9 contraintes des 5 dragons d’or combinés.   
+**73 : L’origami de la patineuse** (10/05/2026), 7+3=10 : victoire de la patineuse.  
+Invention de : <ins>Poème des 9 contraintes des 5 dragons d’or combinés</ins>.   
 5 types de contraintes sur 9 dont un dragon à 3 étoiles.  
 Règles : 	  
 Moins de 10 lignes, 9.  
 468 lettres maximales autorisées, soit 52 lettres par ligne en moyenne, ici : 432 : 60+55+47+41+38+40+47+52+52=432.  
 4+6+8=18, 1+8=9 : chiffre de l’empereur.  
-74 : Sage ou passage (17/05/2026), 7+4=11 : poème en miroir, holorime narratif : Record du monde de longueur d’holorimes (sans tricher), 730 lettres.  
-75 : L’axe de la voie d’harmonie du milieu (02/05/2026), 7+5=12 devises du poème, centon avec le titre.  
+**74 : Sage ou passage** (17/05/2026), 7+4=11 : poème en miroir, holorime narratif : <ins>**Record du monde de longueur d’holorimes**</ins> (sans tricher), 730 lettres.  
+**75 : L’axe de la voie d’harmonie du milieu** (02/05/2026), 7+5=12 devises du poème, centon avec le titre.  
 
 Ma petite rivière
 
@@ -370,18 +401,18 @@ Empereur pour princesse ?
 
 Il faut être similaire,  
 ou complémentaire.  
-Comme la belle grimpante fleurie,  
-qui s’enlace à son pin de nuages d’aiguilles.  
+<ins>Comme la belle grimpante fleurie,  
+qui s’enlace à son pin de nuages d’aiguilles</ins>.  
 Il faut descendre de sa branche et de ses songes,  
 pour que le rêve ne soit pas un mensonge.  
-Capter les étoiles,  
-et envoyer les lucioles.  
+<ins>Capter les étoiles,  
+et envoyer les lucioles</ins>.  
 Tant d’années d’efforts,  
 qui laissent attendre le réconfort.  
 J’ai la beauté, du talent, et de la gentillesse,  
 elles sont aveuglées et à côté passent sans cesse.  
-Le nénuphar reste dans sa boue,  
-mais fleurit encore à la portée du vent.  
+<ins>Le nénuphar reste dans sa boue,  
+mais fleurit encore à la portée du vent</ins>.  
 Pourtant généreux en expériences,  
 elles laissent passer leurs chances.  
 Jugeant trop vite,  
@@ -482,10 +513,10 @@ Je suis de plus en plus fort,
 comme de l’or.  
 Je suis le beau au bois dormant,  
 qui veut être sauvé dans son plan.  
-Ce jour sera où la princesse sera percée,  
+<ins>Ce jour sera où la princesse sera percée,  
 par la clarté des rayons.  
 Où le grand nuage doré,  
-captera sa brume d’argent métamorphosée.  
+captera sa brume d’argent métamorphosée</ins>.  
 Elle est où la princesse,  
 qui saura reconnaître ma sagesse ?  
 
@@ -579,15 +610,6 @@ La journée est finie, devinez ce que sera demain.
 
 Sylvain Meili (2019 : n°13)  
 
-La mort :   
-le renouveau dans l’au-delà  
-et les 4 saisons  
-
-Si la mort est comme le printemps, il fleurit de sa nouvelle jeunesse.  
-Si la mort est comme l’été, il regagne la douce chaleur de son nouveau feuillage.  
-Si la mort est comme l’automne, il prend toutes ses couleurs.  
-Si la mort est comme l’hiver, que son passage soit recouvert d’une belle neige.  
-
 Sylvain Meili (2019 : n°14)  
 
 Poème d’un empereur à sa déesse  
@@ -605,7 +627,7 @@ pour toujours nous admirer.
 Si l’univers disparaissait,  
 j’espère rejoindre un autre univers et toujours faire vivre ce que l’on partageait.  
 
-Sylvain Meili (2020 : n°15)  
+Sylvain Meili (2020 : n°15) 
 
 Poème d’une déesse à son empereur  
 
@@ -749,7 +771,7 @@ pour s’élancer armé ou à mains nues, contrer, tournoyer, sauter et rouler c
 Longue vie à cette nation et à tous ses arts,  
 pour le plus longtemps nous faire goûter son nectar.  
 
-Sylvain Meili (11-12/06/2021 : n°20) 
+Sylvain Meili (11-12/06/2021 : n°20)  
 
 Divine France  
 
@@ -784,18 +806,6 @@ et a le potentiel de toute la félicité.
 
 Sylvain Meili (16/06/2021 : n°21)  
 
-Métaphore du cycle de la vie  
-
-
-Telle une rivière qui commence son chemin de vie, nous franchissons les chutes et nous nous relevons pour être dans l’eau la plus pure comme la truite.  
-Nous aspirons à être beau comme un chat.  
-Nous imaginons la beauté absolue dans ce pays pour construire à côté d’une forêt où l’on se laisse aller à ses songes une belle vie comme un jardin de la qualité d’un empereur.  
-Après la rencontre victorieuse, nous construisons fidèlement le dessin du paradis et faisons place à la nouvelle génération avec les meilleures recettes de l’éducation pour passer de bonnes journées ensemble, puis nous sortons de ce corps pour un corps plus léger et nous atteignons une des dimensions de l’au-delà.  
-
-Reprise de mots de tous les titres des poèmes n°1 à 14 qui forment un poème d’introduction.  
-
-Sylvain Meili (2020 : n°22)  
-
 Divin Vietnam  
 
 Peuple du Vietnam,  
@@ -809,7 +819,7 @@ parait tenir comme un miracle fantastique.
 La flamboyante discipline du đá cầu,  
 le volant au pied franchit le filet dans de sublimes assauts.  
 Les combattants du Vovinam Việt Võ Đạo sont la quintessence,  
-de l’art stimulant nos sens en nous divertissant de mouvements de pieds et poings sensationnels et aussi s’accompagnants de nombreuses armes transcendant l’espace dans cette belle ambiance.  
+de l’art stimulant nos sens en nous divertissant de mouvements de pieds et poings sensationnels et aussi s’accompagnant de nombreuses armes transcendant l’espace dans cette belle ambiance.  
 Les femmes dans leurs costumes áo dài composés d’une robe fendue sur le côté avec un col mao sur un pantalon sont élégantes,  
 elles nous font partager leurs compagnies rayonnantes.  
 En version homme, le costume cintré est mis en valeur,  
@@ -824,6 +834,8 @@ A cette nation, dans vos esprits, du soleil,
 longue vie illuminée et toujours nirvana avec merveilles.  
 
 Sylvain Meili (22-23/02/2022 : n°23)  
+
+**10 ultimes poèmes**  
 
 L’épicéa impérial dans son pré  
 
@@ -1287,18 +1299,18 @@ et le monde est jeu de séduction.
 
 Sylvain Meili (10 novembre 2025 : n°46)  
 
-9  poèmes codés  
+**9  poèmes codés**  
 sous chapitre : la dynastie Song  
 
-47 : Le jardin impérial Genyue. (prose et 10 rimes suivie) 4+7=11, 238 (2 : couple de tout ce qui existe)  
-48 : Education de la famille (anaphore) 4+8=12 (3), 172  
-49 : Vacance des enfants à la fête des bateaux dragon (prose) 4+9=13 (4 : famille)  
-50 : Rocher dragon et fleurs de pierres (rimes suivies) 5, 331  
-51 : 18 sports et jeux chinois (double rime) 5+1=6 faces du jeu de dé. 18+269=287=17 divine chine=8  
-52 : Divine chine impériale (rimes suivies) 5+2=7 (7 de divine chine) 63+39+88=190, 1+9=10  
-53 : La forêt impériale des pics Song (rimes suivies) 5+3=8 forme de l’arbre et racines, 295  
-54 : Empereur Huizong (acrostiche) 5+4=9 (empereur), 201  
-55 : Double dragon (anaphore) 5+5=10 victoire en musique, 5 : les 2 dragons (femme et homme), 59+59=118=10  
+**47 : Le jardin impérial Genyue**. (prose et 10 rimes suivie) 4+7=11, 238 (2 : couple de tout ce qui existe)  
+**48 : Éducation de la famille** (anaphore) 4+8=12 (3), 172  
+**49 : Vacance des enfants à la fête des bateaux dragon** (prose) 4+9=13 (4 : famille)  
+**50 : Rocher dragon et fleurs de pierres** (rimes suivies) 5, 331  
+**51 : 18 sports et jeux chinois** (double rime) 5+1=6 faces du jeu de dé. 18+269=287=17 divine chine=8  
+**52 : Divine chine impériale** (rimes suivies) 5+2=7 (7 de divine chine) 63+39+88=190, 1+9=10  
+**53 : La forêt impériale des pics Song** (rimes suivies) 5+3=8 forme de l’arbre et racines, 295  
+**54 : Empereur Huizong** (acrostiche) 5+4=9 (empereur), 201  
+**55 : Double dragon** (anaphore) 5+5=10 victoire en musique, 5 : les 2 dragons (femme et homme), 59+59=118=10  
 
 Le jardin impérial Genyue  
 
@@ -1599,7 +1611,7 @@ La laideur.
 Te saisir.  
 
 Sylvain Meili (27/02/2026, n°56)  
-Invention de : La poésie montagne avec ses versants.  
+Invention de : <ins>La poésie montagne avec ses versants</ins>.  
 
 Versant plus proportionnel et plus haut du côté du bien que du côté du mal.  
 
@@ -1645,8 +1657,8 @@ La vastitude des éblouissantes animations allument l’universalité.
 
 Sylvain Meili (20/02/2026, n°58)  
 
-Invention de : La triple rime de l’union (3, 1, 3, 1, 3) dans ce poème.  
-Invention de : La poésie de l’ascension (forme croissante avec des phrases séparées de plus en plus longues).  
+Invention de : <ins>La triple rime de l’union</ins> (3, 1, 3, 1, 3) dans ce poème.  
+Invention de : <ins>La poésie de l’ascension</ins> (forme croissante avec des phrases séparées de plus en plus longues).  
 
 Chemin métaphorique  
 
@@ -1733,7 +1745,7 @@ Toujours une nuance de révélations pour entretenir l’émerveillement de la v
 
 Sylvain Meili (25/02/2026, n°61)  
 
-Invention de : La rime de la vie (1, 2, 3, 2, 1, 2, 3, 2, 1).  
+Invention de : <ins>La rime de la vie</ins> (1, 2, 3, 2, 1, 2, 3, 2, 1).  
 
 Spéciale chanson  
 
@@ -1797,7 +1809,7 @@ Sa posture finale signe le zénith triomphal.
 
 Sylvain Meili (21/02/2026, n°63)  
 
-Invention de la : Triple rime de l’union inversée  
+Invention de la : <ins>Triple rime de l’union inversée</ins>  
 (1, 3, 1, 3, 1, 3, 1, 3, 1), 1 prose et 3 rimes suivies...  
 
 Descente en devinette  
@@ -1815,7 +1827,7 @@ L’eau.
 
 Sylvain Meili (27/02/2026, n°64)  
 
-Invention de : La poésie de la descente.  
+Invention de : <ins>La poésie de la descente</ins>.  
 
 La vallée qui joue  
 
@@ -1836,7 +1848,7 @@ La falaise salue le regard du pic en face qui domine.
 
 Sylvain Meili (27/02/2026, n°65)  
 
-Invention de : La poésie de la vallée.  
+Invention de : <ins>La poésie de la vallée</ins>.  
 
 Le parc d’attraction  
 
@@ -1887,7 +1899,7 @@ Le château féerique pointant ses abondantes tours dentelées.
 Entouré au milieu des miroitants étangs fleuris va s’illuminer.  
 Fusées colorées, et dégradés d’explosions successives sont l’enchantement.  
 
-Sylvain Meili (16/03/2026, n°66). Invention de : La poésie en W.  
+Sylvain Meili (16/03/2026, n°66). Invention de : <ins>La poésie en W</ins>.  
 
 L’union mutuelle  
 
@@ -1927,7 +1939,7 @@ Une princesse.
 
 Sylvain Meili (15/03/2026, n°67)  
 
-Invention de : La poésie en M.  
+Invention de : <ins>La poésie en M</ins>.  
 
 L’arbre ancestral  
 
@@ -1960,7 +1972,7 @@ Sa beauté restera encore un peu jusqu’à la toute dernière trace de vie.
 
 Sylvain Meili (29/03/2026, n°68)  
 
-Invention de : La poésie en N.  
+Invention de : <ins>La poésie en N</ins>.  
 
 Du rêve à la contemplation.  
 
@@ -1999,7 +2011,7 @@ En contemplation.
 
 Sylvain Meili (28/03/2026, n°69)  
 
-Invention de : La poésie en И inversée comme 6 et 9.  
+Invention de : <ins>La poésie en И inversée</ins> comme 6 et 9.  
 
 Sylvain le sacré  
 
@@ -2053,35 +2065,35 @@ Une tenue raffinée de l’acrobate chantant et des danseuses admirées.
 Chanson épique projetée par le vaste talent composé de son ravissant prince.  
 
 Sylvain Meili (11/05/2026, n°72)  
-12 contraintes, 7 types différents dont 9 messages.  
-1 : Forme en V : une vallée.  
-2 : Rime embrassée (ligne 6, 7, 8, 9 : ce, és, ées, ce).  
-3 : Prose (ligne 1 à 5).  
-4 : Acrostiche de mots  
-Le jardin parfait de la vie, créer une chanson.  
-5 : Téléstiche : Princesse.  
-6 : Acrostiche initial : Première lettre (initial) d’un mot, lettres  
+12 contraintes, 7 types différents dont *9 messages*.  
+1 : <ins>Forme en V</ins> : une vallée.  
+2 : <ins>Rime embrassée</ins> (ligne 6, 7, 8, 9 : ce, és, ées, ce).  
+3 : <ins>Prose</ins> (ligne 1 à 5).  
+4 : <ins>Acrostiche de mots</ins>  
+*Le jardin parfait de la vie, créer une chanson*.  
+5 : <ins>Téléstiche</ins> : *Princesse*.  
+6 : <ins>Acrostiche initial</ins> : Première lettre (initial) d’un mot, lettres  
 Beau décor.  
-7 : Acrostiche de rang variable, un mot de chaque ligne, phrases verticales.  
-7 : La montagne fleurie me pose un rêve chantant épique.  
-8 : Courage et envie du duo s’offrant comme l’acrobate ravissant.  
+7 : <ins>Acrostiche de rang variable</ins>, un mot de chaque ligne, phrases verticales.  
+7 : *La montagne fleurie me pose un rêve chantant épique*.  
+8 : *Courage et envie du duo s’offrant comme l’acrobate ravissant*.  
 9 : Contrainte : la reprise du même mot d’une ligne pour faire une phrase verticale est interdite.  
 
 La contrainte supprimée donne 4 phrases supplémentaires de bas en haut.  
-9 : Son acrobate futur d’un duo reflète l’envie de l’aimer.  
-10 : Par des pensées d’artistes, le bouquet fleuri fait beaucoup.  
-11 : Le chantant rêve d’un lac reflète au jardin beau.  
-12 : De tenue de délice la berge ornée de noblesse.  
+9 : *Son acrobate futur d’un duo reflète l’envie de l’aimer*.  
+10 : *Par des pensées d’artistes, le bouquet fleuri fait beaucoup*.  
+11 : *Le chantant rêve d’un lac reflète au jardin beau*.  
+12 : *De tenue de délice la berge ornée de noblesse*.  
 Règles :  
 Moins de 10 lignes, 9.  
 468 lettres maximales autorisées, soit 52 lettres par ligne en moyenne, ici : 465, 61+49+51+43+38+48+54+57+64=465  
 4+6+8=18, 1+8=9 : chiffre de l’empereur.  
-Record du monde de complexité poétique.  
-Invention : Poème des 12 contraintes des 7 dragons d’or combinés : n°72.  
+<ins>**Record du monde de complexité poétique**</ins>.  
+**Invention : Poème des 12 contraintes des 7 dragons d’or combinés** : n°72.  
 7 types de contraintes sur 12 dont un dragon à 6 étoiles.  
 Les assonances internes (répétitions de s sons à la fin de plusieurs mots dans un vers) ne sont pas comptés avant car il y en a souvent naturellement en poésie, j’en ai mis exprès quelques unes, donc en les comptant :  
-8 dragons d’or avec les assonances : avec deux sons é dans 5 lignes : 1, 2, 7, 8, 9 et deux sons i dans la ligne 3, cela fait 2 dragons à 6 étoiles.  
-Invention : Les 18 contraintes des 8 dragons d’or combinés.  
+<ins>8 dragons d’or avec les assonances</ins> : avec deux sons é dans 5 lignes : 1, 2, 7, 8, 9 et deux sons i dans la ligne 3, cela fait 2 dragons à 6 étoiles.  
+**Invention : Les 18 contraintes des 8 dragons d’or combinés**.  
 Les acrostiches et le téléstiche créent la transmutation d’un nouveau poème ci-après.  
 
 Beau décor  
@@ -2098,15 +2110,15 @@ Princesse !
 Sylvain Meili (11/05/2026, n°72 bis)  
 
 Le 72 bis est un sous-poème entier de plus issu du n°72 avec son nouveau titre.  
-Record mondial de complexité poétique : n°72, 1 message par ligne, 18 contraintes dont 8 types des 8 dragons d’or combinés.  
+<ins>**Record mondial de complexité poétique**</ins> : n°72, 1 message par ligne, 18 contraintes dont 8 types des 8 dragons d’or combinés.  
 9 lignes, moins de 468 lettres.  
 
-Bonus  
-Amalgam poétique  
-Le polymathe magique : le mélange des lettres entre les deux mots forme amalgam (en anglais) poétique, 2 langues mélangées forment un amalgame. le Y a disparu pour l’ajout d’un A (Amour de la princesse : la magie a transformé le Y en A.  
+**Bonus**  
+**Amalgam poétique**  
+**Le polymathe magique** : le mélange des lettres entre les deux mots forme amalgam (en anglais) poétique, 2 langues mélangées forment un amalgame. le Y a disparu pour l’ajout d’un A (Amour de la princesse : la magie a transformé le Y en A.  
 
 Faire un mot avec les doubles du second poème.  
-Acrobate, Duo, Chantant, Reflète et Rêve sont en double plus les mots de liaison : le, de, un… En récupérant les mots de liaison du texte : Le duo de rêve reflète un acrobate chantant.  
+Acrobate, Duo, Chantant, Reflète et Rêve sont en double plus les mots de liaison : le, de, un… En récupérant les mots de liaison du texte : *Le duo de rêve reflète un acrobate chantant*.  
 Le duo de rêve, inspiré de l’homme et la femme, l’eau du lac et la montagne reflète la performance de l’acrobate chantant.  
 Princesse ! annonce le prochain poème.  
 	
@@ -2125,19 +2137,19 @@ Hautement est la première marche du triomphant gant du succès.
 Sylvain Meili (10/05/2026, n°73)  
 
 7 contraintes, 5 types différents dont 5 messages.  
-1 : Forme en V : phrases qui raccourcissent au centre.  
-2 : Prose  
-3 : Téléstiche : les dernières lettres forment un mot : patinages.  
-4 : Acrostiche de mots : les premiers mots verticaux forment une phrase.  
+1 : <ins>Forme en V</ins> : phrases qui raccourcissent au centre.  
+2 : <ins>Prose</ins>  
+3 : <ins>Téléstiche</ins> : les dernières lettres forment un mot : patinages.  
+4 : <ins>Acrostiche de mots</ins> : les premiers mots verticaux forment une phrase.  
 Pour gagner les jeux d’hivers en glisse, danse hautement.  
-5 : Acrostiche de rang variable  
-5 : La grandeur immaculée est la place magique du succès.  
-6 : De l’approbation du défi d’hivers, l’audace glisse la première.  
-7 : Sur des figures de célébration est le sakura triomphant.  
+5 : <ins>Acrostiche de rang variable</ins>  
+5 : *La grandeur immaculée est la place magique du succès*.  
+6 : *De l’approbation du défi d’hivers, l’audace glisse la première*.  
+7 : *Sur des figures de célébration est le sakura triomphant*.  
 
-Contrainte : la reprise du même mot d’une ligne pour faire une phrase verticale est interdite, dans ce cas l’acrostiche 6 disparait, en supprimant la contrainte la phrase revient, avec ou sans contrainte, cela fait toujours 7 contraintes.  
+<ins>Contrainte</ins> : la reprise du même mot d’une ligne pour faire une phrase verticale est interdite, dans ce cas l’acrostiche 6 disparait, en supprimant la contrainte la phrase revient, avec ou sans contrainte, cela fait toujours 7 contraintes.  
 
-Invention : Poème des 9 contraintes des 5 dragons d’or combinés : n°73.  
+**Invention : Poème des 9 contraintes des 5 dragons d’or combinés** : n°73.  
 5 types de contraintes sur 9 dont un dragon à 3 étoiles.  
 Règles :  
 Moins de 10 lignes, 9.  
@@ -2146,7 +2158,7 @@ Moins de 10 lignes, 9.
 4+6+8=18, 1+8=9 : chiffre de l’empereur.  
 Assonances internes non comptées.  
 
-Sage ou passage  
+**Sage ou passage**  
 
 20, 100 météores en jetant sa traînée sur tout un ciel décore rarement, j’ai envie, viens, le passage des files encensent unanimement, duo de sons errent, narre et te personnifie, on a ces tirs pour ces levées contrées concomitants, avec alléchance projeté sur monts et rêves ailés triomphent à l’ère dorée où lanternes à venir demeurent et délices se renforcent et encore sonner vers ces regards des mets pris, laisse ce pot à restes à Sylvain, pose et lit là, Rose.  
 
@@ -2154,16 +2166,17 @@ Vincent, mets tes oranges tant ça traîne, et surtout ainsi, elle décorera, re
 
 Sylvain Meili (17/05/2026, n°74)  
 
-Record du monde de longueur d’holorime narratif.  
+<ins>**Record du monde de longueur d’holorime narratif**</ins>.  
 Le pas (pied) sage ou le pas (pas être) sage : ça dépend des fois et du passage.  
 Sage ou pas sage, la différence est le passage.  
 17 : poème Divine Chine, 1+7+5+2+2+6=23 (23 poèmes sacrés), 2+3=5 : dragon.  
 Le dragon chinois sacré.  
-Alphanumériques : 373+354=727, ou pour seulement les lettres : 730.  
-Alphanumériques : 727.  
-Lettres : 730.  
+**Alphanumériques** : 373+354=727, ou pour seulement les lettres : 730.  
+**Alphanumériques** : 727.  
+**Lettres** : 730.  
 
-Les 12 devises de l’horloge philosophique des 75 poèmes  
+
+**Les 12 devises de l’horloge philosophique des 75 poèmes**  
 
 12 ans et 12 chiffres de l’horloge pour atteindre 75.  
 
@@ -2185,7 +2198,7 @@ déploie ses talents et ses beautés, est une arme, une défense.
 11. Le plus haut sage n’est pas savoir et voir tout du plus haut, c’est regarder la vie en ayant la meilleure réflexion.  
 12. Zénith des rêves accomplis par la persévérance.  
 
-Décodage  
+**Décodage**  
 1 : voie du milieu (axe).  
 2 : le soi et le tout.  
 3 : haut comme les ailes de l’oiseau qui forment un 3.  
@@ -2199,7 +2212,7 @@ Décodage
 11 : soi et l’autre : regarder l’autre.  
 12 : zénith, tout le cadrant, 1 tour, atteindre l’arrivée de son objectif.  
 
-1. L’axe de la voie d’harmonie du milieu.  
+**1. L’axe de la voie d’harmonie du milieu**.  
 
 2. Garder la voie de l’intuition et se relier au tout avec fermeté.  
 6. L’or est la lumière dans la dureté.  
@@ -2218,949 +2231,990 @@ déploie ses talents et ses beautés, est une arme, une défense.
 
 Sylvain Meili (02/05/2026, n°75)  
 
-Les 75 poèmes codés du multivers 
+Version arrangée des devises en poème : 1, 2, 2, 2, 2, 2, 1 (2 rimes suivies 3 fois, 2 proses 2 fois.  
+S aime, T’es le Poing G (à l’envers), G ressemble à une main fermée en poing comme Gagnant, à 6 lignes et 6 : chiffre de femme.  
 
-33 types de poème dont 16 inventions.
-17 classiques
-Acrostiche : (2) n°33, 54 (commencement par les initials du 1er mot d’une phrase qui forment un mot vertical dans un poème).
-Accrostiche initiale : 72, pareil que le précédent mais aléatoirement, 1 lettre par ligne.
-Acrostiche de mots : 72, 73, (commencement par le 1er mot d’une phrase pour créer une phrase verticale dans un poème).
-Accrostiche de rang variable : 72, 73, pareil que le précédent mais aléatoirement, 1 mot par ligne.
-Anaphore : (7) n°12, 14, 32, 46, 48, 55, 64 (reprises des débuts de phrases antécédents)
-Assonance interne : non comptabilisé car il y en a pratiquement partout, généralement sans faire exprès (répétitions des mêmes sons à la fin des mots à l’intérieur des vers).
-Centon : 71, 75, phrases historiques réorganisées en nouveau poème plus ajout).
-Dialogue (avec rimes suivies) : n°11.
-Holorime partiel : 70 (même pronciation, différents mots).
-Holorime narratif : 74 (tout le texte).
-Prose : (29) poèmes (sans rimes) n°7, 8, 9, 13, 24, 25, 29, 30, 31, 34, 35, 36, 37, 38, 39, 41, 42, 43, 47, 49, 56, 57, 59, 60, 64, 65, 66, 67, 68, 71, 72, 73, 75.
-Quatrain monorime : n°60 (aaaa).
-Rime continue (monorime) : n°26, 71 (aaa…).
-Rime suivie : (26) n°1, 2, 3, 6, 9, 10, 11, 12, 15, 16, 17, 19, 20, 21, 23, 27, 28, 35, 40, 47, 50, 52, 53, 60, 62, 69, 75 (aa).
-Rime embrassée : n°45, 72 (abba).
-Rimes croisées : n°62 (abab).
-Téléstiche : 72, 73 (contraire d’acrostiche en fin de phrase).
+**Les 75 poèmes codés du multivers**  
 
-16 inventions
-9 poémes de structure 
-Poème impérial : mon invention, il reprend au moins un mot du titre d’un ensemble de poèmes : (Métaphore du cycle de la vie), poème n°22 sur les poèmes 1 à 14.
-Poème de l’ascension (de la montée) : n°58.
-Poème de la montagne : (2) n°56, 57.
-Poème de la descente : n°64.
-Poème en V (de la vallée) : n°65, 72, 73.
-Poème en W : n°66.
-Poème en M : n°67.
-Poème en N : n°68.
-Poème en И inversé : n°69.
-5 poèmes de rimes 
-Double rime : mon invention, je mets la même rime en début et fin de vers (Le Kung-fu légendaire), poème n°18 et 51.
-Rime des dragons chinois : mon invention, 181, répétition de la même lettre 8 fois (S) après un seul vers de début et avant un seul vers de fin (La beauté asiatique), poème n°5. Les deux 1 symbolisent l’homme et la femme.
-Triple rime de l’union : n°58, (3, 1, 3, 1, 3…).
-Triple rime de l’union inversée : n°63, (1, 3, 1, 3, 1, 3, 1, 3, 1…).
-Rime de la vie : n°61, (1, 2, 3, 2, 1, 2, 3, 2, 1…).
-2 poèmes combinatoires
-Poème des 7 dragons d’or combinés : n°72, moins de 10 lignes et 468 lettres à 7 types de contraintes sur 12 dont un dragon à 6 étoiles.
-Poème des 5 dragons d’or combinés : n°73, moins de 10 lignes et 468 lettres à 5 types de contraintes sur 9 dont un dragon à 3 étoiles.
-Pour mon cas 9 lignes pour les 2.
+<ins>33 types de poème dont 16 inventions</ins>.  
+<ins>17 classiques</ins>  
+**Acrostiche** : (2) n°33, 54 (commencement par les initiales du 1er mot d’une phrase qui forment un mot vertical dans un poème).  
+**Acrostiche initiale** : 72, pareil que le précédent mais aléatoirement, 1 lettre par ligne.  
+**Acrostiche de mots** : 72, 73, (commencement par le 1er mot d’une phrase pour créer une phrase verticale dans un poème).  
+**Acrostiche de rang variable** : 72, 73, pareil que le précédent mais aléatoirement, 1 mot par ligne.  
+**Anaphore** : (7) n°12, 14, 32, 46, 48, 55, 64 (reprises des débuts de phrases antécédents).  
+**Assonance interne** : non comptabilisé car il y en a pratiquement partout, généralement sans faire exprès (répétitions des mêmes sons à la fin des mots à l’intérieur des vers).  
+**Centon** : 71, 75, phrases historiques réorganisées en nouveau poème plus ajout).  
+**Dialogue** (avec rimes suivies) : n°11.  
+**Holorime partiel** : 70 (même prononciation, différents mots).  
+**Holorime narratif** : 74 (tout le texte).  
+**Prose** : (29) poèmes (sans rimes) n°7, 8, 9, 13, 24, 25, 29, 30, 31, 34, 35, 36, 37, 38, 39, 41, 42, 43, 47, 49, 56, 57, 59, 60, 64, 65, 66, 67, 68, 71, 72, 73, 75.
+**Quatrain monorime** : n°60 (aaaa).  
+**Rime continue** (monorime) : n°26, 71 (aaa…).  
+**Rime suivie** : (26) n°1, 2, 3, 6, 9, 10, 11, 12, 15, 16, 17, 19, 20, 21, 23, 27, 28, 35, 40, 47, 50, 52, 53, 60, 62, 69, 75 (aa).  
+**Rime embrassée** : n°45, 72 (abba).  
+**Rimes croisées** : n°62 (abab).  
+**Téléstiche** : 72, 73 (contraire d’acrostiche en fin de phrase).  
 
-Les dragons d’argent et de bronze combinés 
-(A partir de 5 types de contraintes)
-Poème des (…) dragons d’argents combinés. 
-Plus de 10 lignes (10 à 19), moins de 936 lettres.
-Poème des (…) dragons de bronze combinés. 
-Plus de 20 lignes (20 à 29), moins de 1404 lettres.
-A chaque contrainte additionnée, le dragon gagne 1 étoile en plus.
-Si le poème n’a pas d’histoire poétique cohérente, c’est de la triche donc pénalités ou non validé, des suites de mots sans logique égal éliminé sinon il ne faut pas s’incruster ou obligation d’inventer un autre nom.
-Ce qui compte est le nombre de type de contraintes et le nombre total, ex : les 12 contraintes des 7 dragons d’or combinés dont un dragon à 6 étoiles (n°72).
+<ins>16 inventions</ins>  
+*9 poèmes de structure*  
+**Poème impérial** : mon invention, il reprend au moins un mot du titre d’un ensemble de poèmes : (Métaphore du cycle de la vie), poème n°22 sur les poèmes 1 à 14.  
+**Poème de l’ascension (de la montée)** : n°58.  
+**Poème de la montagne** : (2) n°56, 57.  
+**Poème de la descente** : n°64.  
+**Poème en V (de la vallée)** : n°65, 72, 73.  
+**Poème en W** : n°66.  
+**Poème en M** : n°67.  
+**Poème en N** : n°68.  
+**Poème en И inversé** : n°69.  
+*5 poèmes de rimes*  
+**Double rime** : mon invention, je mets la même rime en début et fin de vers (Le Kung-fu légendaire), poème n°18 et 51.  
+**Rime des dragons chinois** : mon invention, 181, répétition de la même lettre 8 fois (S) après un seul vers de début et avant un seul vers de fin (La beauté asiatique), poème n°5. Les deux 1 symbolisent l’homme et la femme.  
+**Triple rime de l’union** : n°58, (3, 1, 3, 1, 3…).  
+**Triple rime de l’union inversée** : n°63, (1, 3, 1, 3, 1, 3, 1, 3, 1…).  
+Rime de la vie : n°61, (1, 2, 3, 2, 1, 2, 3, 2, 1…).  
+*2 poèmes combinatoires*  
+**Poème des 7 dragons d’or combinés** : n°72, moins de 10 lignes et 468 lettres à 7 types de contraintes sur 12 dont un dragon à 6 étoiles.  
+**Poème des 5 dragons d’or combinés** : n°73, moins de 10 lignes et 468 lettres à 5 types de contraintes sur 9 dont un dragon à 3 étoiles.  
+Pour mon cas 9 lignes pour les 2.  
 
-Poèmes par année
-Chaque poème est codé par son chiffre et a un peu de leçon philosophique.
-2014. (1), 8 : Le jardin parfait ne peut se séparer de sa montagne.
-2019. (7), 3 : La truite fario, 4 : Le chat parfait, 5 : La beauté asiatique, 7 : Songes des huit dragons du jardin de l’empereur, 12 : Education, 13 : Une journée idéale en famille, 14 : La mort, le renouveau dans l’au-delà et les 4 saisons. 
-2020. (11), 1 : Ma petite rivière, 2 : Belles chutes d’eau, 6 : Forêt impériale, 9 : Empereur pour princesse ?, 10 : La victoire retrouvée, 11 : Joute de poèmes de deux fidèles, 15 : Poème d’un empereur à sa déesse, 16 : Poème d’une déesse à son empereur 17 : Divine Chine, 18 : Le Kung-fu légendaire, 22 : Métaphore du cycle de la vie.
-2021. (3), 19 : Divine Corée, 20 : Divin Japon, 21 Divine France.
-2022. (6), 23 : Divin Vietnam (22 et 23/02), 24 : L’épicéa impérial dans son pré (09/11), 26 : Bambou impérial (13/11), 27 : Promenade avec sa divine (17/11), 28 : Partenaires de vie (19/11), 33 : L’empereur Sylvain (03/11). 
-2023. (6), 25 : Noël sous la neige (02/07), 31 : Cueillir la beauté des saisons : printemps, été, automne, hiver (12/07), 29 : Les jolis oiseaux du village (13/07), 30 : La maison en pierres (13/07), 32 : L’eau vivante (16/07), 34 : Le duo des merveilles (28/09).
-2024. (5), 35 : L’or impérial (07/06), 36 : Le dragon Chinois (07/06), 37 : Hymne de la victoire de la Terre, Libertés d’un monde meilleur (07/06). 38 : Vacances utopiques au jardin (12/10), 39 : Le monde fantastique enchanté (19/12).
-2025. (16), 40 : La beauté magique (03/02), 41 : Nos amis de l’univers (01/11), 42 : Les facettes de la poésie (01/11), 43 : L’exploration cosmique (01/11), 44 : L’infini cercle de la vie (08/11), 45 : L’empereur de chine au paradis central (09/11). 46 : Le spectacle alchimique impérial (10/11), 47 : Le jardin impérial Genyue (12/11), 48 : Education de la famille (11/11), 49 : Vacance des enfants à la fête des sports du lac Jinming (14/11), 50 : Rocher dragon et fleurs de pierres (11/11),  51 : 18 jeux et sports chinois (15/11), 52 : Divine chine impériale (12/11), 53 : La forêt impériale des pics Song (12/11), 54 : Empereur Huizong (11/11), 55 : Double dragon (13/11).
-2026. (20), 56 : Le bien et le mal (27/02), 57 : Le temps (27/02), 58 : La vie (20/02), 59 : Chemin métaphorique (23/02), 60 : Toupie éternelle et Miss Gatling (07/02), 61 : Le bonsaï impérial (25/02), 62 : Spéciale chanson (02/02), 63 : La patineuse artistique (21/02), 64 : Descente en devinette (27/02), 65 : La vallée qui joue (27/02), 66 : Le parc d’attraction (16/03), 67 : L’union mutuelle (15/03), 68 : L’arbre ancestral (29/03), 69 : Du rêve à la contemplation (28/03), 70 : Sylvain le sacré (04/05), 71 : Merveilleux bonheur (30/03), 72 : Le polymathe magique (11/05), 73 : L’origami de la patineuse, (10/05), 74 : Sage ou passage (17/05), 75 : L’axe de la voie d’harmonie du milieu (02/05).
+<ins>Les dragons d’argent et de bronze combinés</ins>  
+(A partir de 5 types de contraintes)  
+**Poème des (…) dragons d’argents combinés**.  
+Plus de 10 lignes (10 à 19), moins de 936 lettres.  
+**Poème des (…) dragons de bronze combinés**.  
+Plus de 20 lignes (20 à 29), moins de 1404 lettres.  
+**A chaque contrainte additionnée, le dragon gagne 1 étoile en plus**.  
+Si le poème n’a pas d’histoire poétique cohérente, c’est de la triche donc pénalités ou non validé, des suites de mots sans logique égal éliminé sinon il ne faut pas s’incruster ou obligation d’inventer un autre nom.  
+Ce qui compte est le nombre de type de contraintes et le nombre total, ex : les 12 contraintes des 7 dragons d’or combinés dont un dragon à 6 étoiles (n°72).  
 
-Nombre de poème par année :
-2014 : 1, 2019 : 7, 2020 : 11, 2021 : 3, 2022 : 6, 2023 : 6, 2024 : 5, 2025 : 16, 2026 : 20.
-Une montagne de poésie qui finit en pic.
-Entre le Mont Saint-Michel et la montagne Meili.
+**Poèmes par année**  
+Chaque poème est codé par son chiffre et a un peu de leçon philosophique.  
+**2014**. (1), 8 : Le jardin parfait ne peut se séparer de sa montagne.  
+**2019**. (7), 3 : La truite fario, 4 : Le chat parfait, 5 : La beauté asiatique, 7 : Songes des huit dragons du jardin de l’empereur, 12 : Éducation, 13 : Une journée idéale en famille, 14 : La mort, le renouveau dans l’au-delà et les 4 saisons.  
+**2020**. (11), 1 : Ma petite rivière, 2 : Belles chutes d’eau, 6 : Forêt impériale, 9 : Empereur pour princesse ?, 10 : La victoire retrouvée, 11 : Joute de poèmes de deux fidèles, 15 : Poème d’un empereur à sa déesse, 16 : Poème d’une déesse à son empereur 17 : Divine Chine, 18 : Le Kung-fu légendaire, 22 : Métaphore du cycle de la vie.  
+**2021**. (3), 19 : Divine Corée, 20 : Divin Japon, 21 Divine France.  
+**2022**. (6), 23 : Divin Vietnam (22 et 23/02), 24 : L’épicéa impérial dans son pré (09/11), 26 : Bambou impérial (13/11), 27 : Promenade avec sa divine (17/11), 28 : Partenaires de vie (19/11), 33 : L’empereur Sylvain (03/11).  
+**2023**. (6), 25 : Noël sous la neige (02/07), 31 : Cueillir la beauté des saisons : printemps, été, automne, hiver (12/07), 29 : Les jolis oiseaux du village (13/07), 30 : La maison en pierres (13/07), 32 : L’eau vivante (16/07), 34 : Le duo des merveilles (28/09).  
+**2024**. (5), 35 : L’or impérial (07/06), 36 : Le dragon Chinois (07/06), 37 : Hymne de la victoire de la Terre, Libertés d’un monde meilleur (07/06). 38 : Vacances utopiques au jardin (12/10), 39 : Le monde fantastique enchanté (19/12).  
+**2025**. (16), 40 : La beauté magique (03/02), 41 : Nos amis de l’univers (01/11), 42 : Les facettes de la poésie (01/11), 43 : L’exploration cosmique (01/11), 44 : L’infini cercle de la vie (08/11), 45 : L’empereur de chine au paradis central (09/11). 46 : Le spectacle alchimique impérial (10/11), 47 : Le jardin impérial Genyue (12/11), 48 : Education de la famille (11/11), 49 : Vacance des enfants à la fête des sports du lac Jinming (14/11), 50 : Rocher dragon et fleurs de pierres (11/11),  51 : 18 jeux et sports chinois (15/11), 52 : Divine chine impériale (12/11), 53 : La forêt impériale des pics Song (12/11), 54 : Empereur Huizong (11/11), 55 : Double dragon (13/11).  
+**2026**. (20), 56 : Le bien et le mal (27/02), 57 : Le temps (27/02), 58 : La vie (20/02), 59 : Chemin métaphorique (23/02), 60 : Toupie éternelle et Miss Gatling (07/02), 61 : Le bonsaï impérial (25/02), 62 : Spéciale chanson (02/02), 63 : La patineuse artistique (21/02), 64 : Descente en devinette (27/02), 65 : La vallée qui joue (27/02), 66 : Le parc d’attraction (16/03), 67 : L’union mutuelle (15/03), 68 : L’arbre ancestral (29/03), 69 : Du rêve à la contemplation (28/03), 70 : Sylvain le sacré (04/05), 71 : Merveilleux bonheur (30/03), 72 : Le polymathe magique (11/05), 73 : L’origami de la patineuse, (10/05), 74 : Sage ou passage (17/05), 75 : L’axe de la voie d’harmonie du milieu (02/05).  
 
-Poèmes
-Plus de 1500 lignes de poésie.
-La plupart des lieux (rivière, village, maison, montagne…) et personnes dans les poèmes sont fictifs sauf les poèmes sur les pays…
-Les titres et thèmes de mes poèmes sont respectés à fond dans la narration contrairement beaucoup d’autres dont le titre est évoqué que par quelques lignes.
+<ins>Nombre de poème par année</ins> :  
+2014 : 1, 2019 : 7, 2020 : 11, 2021 : 3, 2022 : 6, 2023 : 6, 2024 : 5, 2025 : 16, 2026 : 20.  
+Une montagne de poésie qui finit en pic.  
+Entre le Mont Saint-Michel et la montagne Meili.  
 
-Thématiques des poèmes
-Nature (18)
-Eau : 32 et 64, rivière : 1, chute d’eau : 2, bambou : 26, arbre : 68, épicéa : 24, bonsaï : 61, forêt : 6 et 53 (+ montagne), jardin : 8 et 47, rocher : 50, vallée : 65, saisons : 31, truite : 3, chat : 4, oiseaux : 29.
-Sport et jeux (6)
-Kung-fu : 18, sports chinois : 51, patinage : 63, 71, 73, jeux : 66.
-Philosophie (7)
-Education : 12 et 48, mort : 14, cycle vie : 22, philosophie : 43, 54, 75.
-Famille : (3) 
-13, 25 et 49. 
-Romantisme : (21) 
-5, 7, 10, 11, 15, 16, 27, 28, 34, 38, 39, 40, 45, 55, 58, 60, 62, 67, 69, 72, 74.
-Vie humaine : (14) 
-9, 30, 33, 35, 36, 37, 41, 42, 44, 46, 56, 57, 59, 70.
-Pays : (6) 
-17, 19, 20, 21, 23, 52.
+<ins>Poèmes</ins>  
+Plus de 1500 lignes de poésie.  
+La plupart des lieux (rivière, village, maison, montagne…) et personnes dans les poèmes sont fictifs sauf les poèmes sur les pays…  
+Les titres et thèmes de mes poèmes sont respectés à fond dans la narration contrairement beaucoup d’autres dont le titre est évoqué que par quelques lignes.  
 
-Synthèse 
-Les poèmes sont une synthèse philosophique un peu comme les devises et le logo.
+<ins>Thématiques des poèmes</ins>  
+<ins>Nature</ins> (18)  
+Eau : 32 et 64, rivière : 1, chute d’eau : 2, bambou : 26, arbre : 68, épicéa : 24, bonsaï : 61, forêt : 6 et 53 (+ montagne), jardin : 8 et 47, rocher : 50, vallée : 65, saisons : 31, truite : 3, chat : 4, oiseaux : 29.  
+<ins>Sport et jeux</ins> (6)  
+Kung-fu : 18, sports chinois : 51, patinage : 63, 71, 73, jeux : 66.  
+<ins>Philosophie</ins> (7)  
+Éducation : 12 et 48, mort : 14, cycle vie : 22, philosophie : 43, 54, 75.  
+<ins>Famille</ins> : (3)  
+13, 25 et 49.  
+<ins>Romantisme</ins> : (21)  
+5, 7, 10, 11, 15, 16, 27, 28, 34, 38, 39, 40, 45, 55, 58, 60, 62, 67, 69, 72, 74.  
+<ins>Vie humaine</ins> : (14)  
+9, 30, 33, 35, 36, 37, 41, 42, 44, 46, 56, 57, 59, 70.  
+<ins>Pays</ins> : (6)  
+17, 19, 20, 21, 23, 52.  
 
-Poèmes 17 à 23
-17 à 23 fait 7 chiffres différents.
-Les titres et numéros des poèmes 17 à 23 sont la métaphore de la bataille pour transformer les forces du mal à la victoire de l’harmonie/l’amour. 
-17 : dieu, 18 : le combat (Kung-fu), 19 : pour arrêter le danger de l’intelligence artificielle, 20 : la vague de virus et les méchants, 21 : l’amour, 22 dévoile ce qui est caché, 23 : réunir les dragons pour le nirvana, les merveilles, l’amour (code VIETNAM).
+<ins>Synthèse</ins>  
+Les poèmes sont une synthèse philosophique un peu comme les devises et le logo.  
 
-Le chat parfait
-C’est symbolique, la perfection n’est pas à généraliser à tous les chats ni même à un seul.
+<ins>Poèmes 17 à 23</ins>  
+17 à 23 fait 7 chiffres différents.  
+Les titres et numéros des poèmes 17 à 23 sont la métaphore de la bataille pour transformer les forces du mal à la victoire de l’harmonie/l’amour.  
+17 : dieu, 18 : le combat (Kung-fu), 19 : pour arrêter le danger de l’intelligence artificielle, 20 : la vague de virus et les méchants, 21 : l’amour, 22 dévoile ce qui est caché, 23 : réunir les dragons pour le nirvana, les merveilles, l’amour (code VIETNAM).  
 
-Songe des huits dragons du jardin de l’empereur
-J’ai mis songe au lieu de rêve car cela sonnait mieux et parce que j’ai une autre raison à deviner. Le 7 inversé de la lettre du mot rêve correspond au 7 du numéro du poème.
+<ins>Le chat parfait</ins>  
+C’est symbolique, la perfection n’est pas à généraliser à tous les chats ni même à un seul.  
 
-Le jardin parfait ne peux se séparer de sa montagne
-Il peut se rapprocher de la perfection au niveau des nuances des beautés des saisons mais le froid de l’hiver fait souffrir, surtout les animaux.
+<ins>Songe des huits dragons du jardin de l’empereur</ins>  
+J’ai mis songe au lieu de rêve car cela sonnait mieux et parce que j’ai une autre raison à deviner. Le 7 inversé de la lettre du mot rêve correspond au 7 du numéro du poème.  
 
-Empereur pour princesse ?
-Des rimes suivies et quelques passages en proses métaphoriques pour aérer le poème (10 sur 120). Le seul au monde à avoir fait l’inventaire de tous les types de refus, en plus en rimes et en proses méta-phoriques pour faire mieux.
+<ins>Le jardin parfait ne peux se séparer de sa montagne</ins>  
+Il peut se rapprocher de la perfection au niveau des nuances des beautés des saisons mais le froid de l’hiver fait souffrir, surtout les animaux.  
 
-La mort, le renouveau dans l’au-delà et les 4 saisons
-Le passage dans l’au-delà est censé être un tunnel (pas toujours le cas), pas une porte mais c’est une métaphore que j’ai utilisé pour mon poème (voir décodage des 23 poèmes).
+<ins>Empereur pour princesse ?</ins>  
+Des rimes suivies et quelques passages en proses métaphoriques pour aérer le poème (10 sur 120). Le seul au monde à avoir fait l’inventaire de tous les types de refus, en plus en rimes et en proses méta-phoriques pour faire mieux.  
 
-Divin Japon
-Il a été entièrement réalisé en écoutant le groupe japonais C-ute, album Queen of Jpop, chanson n°8 (Aitai Aitai Aitai na)  en premier, sortie en 2013.
+<ins>La mort, le renouveau dans l’au-delà et les 4 saisons</ins>  
+Le passage dans l’au-delà est censé être un tunnel (pas toujours le cas), pas une porte mais c’est une métaphore que j’ai utilisé pour mon poème (voir décodage des 23 poèmes).  
 
-Divin Vietnam
-La dernière phrase reprend les premières lettres du mot Vietnam : 
-Vie Illuminée Et Toujours Nirvana Avec Merveilles (c’est le souhait).
-2+3=5 (dernier couple de dragon pour finir les poèmes).
-Dans Vietnam, il y a le son de vie et de âme.
+<ins>Divin Japon</ins>  
+Il a été entièrement réalisé en écoutant le groupe japonais C-ute, album Queen of Jpop, chanson n°8 (Aitai Aitai Aitai na)  en premier, sortie en 2013.  
 
-Métaphore du cycle de la vie
-Si l’on compte cette introduction qui reprend des mots de tous les titres des poèmes 1 à 14, cela fait le 22ème poème caché.
-2+2=4 (4ème dimension).
-Dévoilement des vérités qui sont cachées.
+<ins>Divin Vietnam</ins>  
+La dernière phrase reprend les premières lettres du mot Vietnam :  
+Vie Illuminée Et Toujours Nirvana Avec Merveilles (c’est le souhait).  
+2+3=5 (dernier couple de dragon pour finir les poèmes).  
+Dans Vietnam, il y a le son de vie et de âme.  
 
-Divine Chine
-La Chine a 12 poèmes avec Le Kung-fu légendaire et Le dragon Chinois, plus ceux du cycle Song.
-J’ai rajouté à Divine Chine les rimes que j’ai déjà utilisées pour Divin Vietnam pour qu’il soit plus proche de la perfection. 
+<ins>Métaphore du cycle de la vie</ins>  
+Si l’on compte cette introduction qui reprend des mots de tous les titres des poèmes 1 à 14, cela fait le 22ème poème caché.  
+2+2=4 (4ème dimension).  
+Dévoilement des vérités qui sont cachées.  
+
+<ins>Divine Chine</ins>  
+La Chine a 12 poèmes avec Le Kung-fu légendaire et Le dragon Chinois, plus ceux du cycle Song.  
+J’ai rajouté à Divine Chine les rimes que j’ai déjà utilisées pour Divin Vietnam pour qu’il soit plus proche de la perfection.  
 Les montagnes dansent et sautent dans les nuages, 
-et nous ravissent avec leurs temples qui subliment le paysage.
+et nous ravissent avec leurs temples qui subliment le paysage.  
 
-Divine France
-J’ai presque retiré les passages sur les fromages mais j’espère qu’un jour cela sera un produit que l’on fera sans maltraitance animal et sans tuer (voir proverbe 880).
+<ins>Divine France</ins>  
+J’ai presque retiré les passages sur les fromages mais j’espère qu’un jour cela sera un produit que l’on fera sans maltraitance animal et sans tuer (voir proverbe 880).  
 
-L’épicéa commun 
-Pour la Chine, son cousin le Picea asperata sera l’épicéa impérial. 
+<ins>L’épicéa commun</ins>  
+Pour la Chine, son cousin le Picea asperata sera l’épicéa impérial.  
 
-Le monde fantastique enchanté
-Réalisé en écoutant le chanteur Chinois Hu Ge Nirvana in fire ost, When the wind blows (2015).
+<ins>Le monde fantastique enchanté</ins>  
+Réalisé en écoutant le chanteur Chinois Hu Ge Nirvana in fire ost, When the wind blows (2015).  
 
-Le dragon Chinois
-2024 : l’année du dragon Chinois de bois
+<ins>Le dragon Chinois</ins>  
+2024 : l’année du dragon Chinois de bois  
 2+2+4=8 (arbre : autrefois 3 arbres en paréidolies de dragon, double dragon).
-5 poèmes réalisés pour l’année du dragon, 5 comme dragon.
+5 poèmes réalisés pour l’année du dragon, 5 comme dragon.  
 
-8 dragons
-C’est surtout une interprétation artistique.
-2 dragons rouges de l’est : Japon 
-2 dragons jaunes de l’ouest : Chine, le dragon d’or est le 9ème dragon qui est l’empereur de l’empire du milieu ou peut être l’empereur du Japon ou le président d’un pays asiatique.
-2 dragons bleus du nord : Corée (inclus la Mongolie)
-2 dragons verts du sud : Vietnam (inclus aussi les autres pays d’Asie du sud : Thaïlande, Myanmar, Laos, Cambodge, Malaisie, Philippines, Indonésie, Brunei, Népal, Bhoutan).
+<ins>8 dragons</ins>  
+C’est surtout une interprétation artistique.  
+2 dragons rouges de l’est : Japon  
+2 dragons jaunes de l’ouest : Chine, le dragon d’or est le 9ème dragon qui est l’empereur de l’empire du milieu ou peut être l’empereur du Japon ou le président d’un pays asiatique.  
+2 dragons bleus du nord : Corée (inclus la Mongolie)  
+2 dragons verts du sud : Vietnam (inclus aussi les autres pays d’Asie du sud : Thaïlande, Myanmar, Laos, Cambodge, Malaisie, Philippines, Indonésie, Brunei, Népal, Bhoutan).  
 
-5 pays
+<ins>5 pays</ins>  
 Chine, Japon, Corée, Vietnam, France (dragon européen différent de l’asiatique).
-Le chiffre du dragon : 5.
-Dualité dans les poèmes
+Le chiffre du dragon : 5.  
+
+<ins>Dualité dans les poèmes</ins>  
 Voici les titres des poèmes où j’évoque ou dénonce la bêtise, ou il y a dualité.
-9 : Empereur pour princesse, 37 : hymne de la victoire de la Terre, libertés d’un monde meilleur, 41 : Nos amis de l’univers, 46 : Le spectacle alchimique impériale.
+9 : Empereur pour princesse, 37 : hymne de la victoire de la Terre, libertés d’un monde meilleur, 41 : Nos amis de l’univers, 46 : Le spectacle alchimique impériale.  
 
-Moujonc
-Moujonc est mon invention : l'esprit plus mou qu'un jonc comme une herbe molle, bambou est le maximum.
-Mougeon existait avant (mélange entre suiveur de mouton, et idiot de pigeon), je préfère la version qui ne rabaisse pas les animaux.
+<ins>Moujonc</ins>  
+Moujonc est mon invention : l'esprit plus mou qu'un jonc comme une herbe molle, bambou est le maximum.  
+Mougeon existait avant (mélange entre suiveur de mouton, et idiot de pigeon), je préfère la version qui ne rabaisse pas les animaux.  
 
-Anecdote
-Les poèmes 44 (L’infini cercle de la vie), 46 (Le spectacle alchimique impérial), et 59 (Chemin métaphorique) ont été fait suite à une blague en essayant d’être abstrait ou hasardeux, mais ma logique a trouvé des choses intéressantes pour les réordonner et les transformer en poèmes sérieux.
+<ins>Anecdote</ins>  
+Les poèmes 44 (L’infini cercle de la vie), 46 (Le spectacle alchimique impérial), et 59 (Chemin métaphorique) ont été fait suite à une blague en essayant d’être abstrait ou hasardeux, mais ma logique a trouvé des choses intéressantes pour les réordonner et les transformer en poèmes sérieux.  
 
-Ordre d’arrivée
-Poèmes du 27/02/2026, 57 : Le temps, 56 : Le bien et le mal, 64 : Descente en devinette, 65 : La vallée qui joue.
+<ins>Ordre d’arrivée</ins>  
+Poèmes du 27/02/2026, 57 : Le temps, 56 : Le bien et le mal, 64 : Descente en devinette, 65 : La vallée qui joue.  
 
-La patineuse artistique
-21/02/2026.
-Quand j’ai finit les 17 lignes de mon poème, à la télévision, j’ai entendu : tu n’as pas finit, je pensais déjà avant qu’il manquait quelque chose mais je voulais me reposer et finir une autre fois.
-Le 22/03/2026 : j’ai ajouté les 4 lignes en plus sur le passage romantique pour arriver à 21.
-J’ai inversé les vers entre le 8ème et la 18ème vers de l’ancienne version pour être plus véridique parce qu’elles n’effectuent pas le triple axel en fin car elles ont plus d’énergie au début.
+<ins>La patineuse artistique</ins>  
+21/02/2026.  
+Quand j’ai finit les 17 lignes de mon poème, à la télévision, j’ai entendu : tu n’as pas finit, je pensais déjà avant qu’il manquait quelque chose mais je voulais me reposer et finir une autre fois.  
+Le 22/03/2026 : j’ai ajouté les 4 lignes en plus sur le passage romantique pour arriver à 21.  
+J’ai inversé les vers entre le 8ème et la 18ème vers de l’ancienne version pour être plus véridique parce qu’elles n’effectuent pas le triple axel en fin car elles ont plus d’énergie au début.  
 
-7 sujets de poème en double (14 poèmes)
-6 : Forêt impériale et 53 : La forêt impériale des pics Song.
-8 : Le jardin parfait ne peut se séparer de sa montagne et 47 : Le jardin impérial Genyue.
-12 : Education et 48 : Education de la famille.
-17 : Divine chine et 52 : Divine chine impériale.
-33 : L’empereur Sylvain et 70 : Sylvain le sacré.
-63 : Exception : 3 poèmes. La patineuse artistique, 71 : Merveilleux bonheur qui évoque la nature mélangée avec le patinage de manière plus abstraite, 73 : L’origami de la patineuse.
-67 : L’union mutuelle et 69 : Du rêve à la contemplation.
-Résumé : Jardin et forêt, le soi, éducation, pays, spectacle, cheminnement de vie.
+<ins>7 sujets de poème en double</ins> (14 poèmes)  
+6 : Forêt impériale et 53 : La forêt impériale des pics Song.  
+8 : Le jardin parfait ne peut se séparer de sa montagne et 47 : Le jardin impérial Genyue.  
+12 : Éducation et 48 : Éducation de la famille.  
+17 : Divine chine et 52 : Divine chine impériale.  
+33 : L’empereur Sylvain et 70 : Sylvain le sacré.  
+63 : Exception : 3 poèmes. La patineuse artistique, 71 : Merveilleux bonheur qui évoque la nature mélangée avec le patinage de manière plus abstraite, 73 : L’origami de la patineuse.  
+67 : L’union mutuelle et 69 : Du rêve à la contemplation.  
+Résumé : Jardin et forêt, le soi, éducation, pays, spectacle, cheminement de vie.  
 
-Fin
-Codage terminé des 55 poèmes le 15/11/2025.
-1+2+3+4+5+6+7+8+9+10 (victoire) = 55.
-Le 29/03/2026 : 69 poèmes.
-Le 04/05/2026 : 72 poèmes.
-Le 11/05/2026 : 75 poèmes.
+<ins>Fin</ins>  
+Codage terminé des 55 poèmes le 15/11/2025.  
+1+2+3+4+5+6+7+8+9+10 (victoire) = 55.  
+Le 29/03/2026 : 69 poèmes.  
+Le 04/05/2026 : 72 poèmes.  
+Le 11/05/2026 : 75 poèmes.  
 
-Voix IA
-J’ai utilisé la plus belle voix féminine que je puisse trouver pour réciter mes poèmes en vidéo, malheureuseument devenue indisponible après les 39 premiers.
+<ins>Voix IA</ins>  
+J’ai utilisé la plus belle voix féminine que je puisse trouver pour réciter mes poèmes en vidéo, malheureusement devenue indisponible après les 39 premiers.  
 
-Dessins
-Je pourrai associer un dessin à un proverbe ou à un poème et inventer une calligraphie mais je ne sais pas si j’en ai la motivation dans cette vie. Je peux le faire au paradis.
-Il faudrait aussi redessiner la photo des 18 paréidolies de l’affiche de Star Wars pour être plus réaliste.
-Dessiner le jardin parfait en version 4 saisons et version neige + version à partir de sous l’eau.
-Redessiner chaque paréidolie ou en image de synthèse serait intéressant.
+<ins>Dessins</ins>  
+Je pourrai associer un dessin à un proverbe ou à un poème et inventer une calligraphie mais je ne sais pas si j’en ai la motivation dans cette vie. Je peux le faire au paradis.  
+Il faudrait aussi redessiner la photo des 18 paréidolies de l’affiche de Star Wars pour être plus réaliste.  
+Dessiner le jardin parfait en version 4 saisons et version neige + version à partir de sous l’eau.  
+Redessiner chaque paréidolie ou en image de synthèse serait intéressant.  
 
-Anticipation de critique
+<ins>Anticipation de critique</ins>  
 Le code est facile car expliqué simplement (c’est un enrichissement amusant et symbolique), pas d’anachronisme car le cycle des poèmes Song est séparé mais enrichissant l’oeuvre, mise en avant des défauts et de l'idéal du monde, soi imparfait mais cherchant à montrer le meilleur.  
-Le bien et le mal est un résumé, ce n’est pas pour montrer la nuance de gris mais montrer les grandes différences.
-Les poèmes hasadeux ne forcent pas le sens car ils ont été purifié et veulent montrer un idéal visé.
-La mise en avant auto centré est justifié par mon expérience, pour montrer mon but, constater ou parce que les 2 poèmes sur Sylvain étaient le plus évident et facile pour mettre la performance de style et montrer une vision.
-Pas besoin de mettre trop d’émotions, à vous de l’maginer, la narration est nécessaire à l’imagination.
+Le bien et le mal est un résumé, ce n’est pas pour montrer la nuance de gris mais montrer les grandes différences.  
+Les poèmes hasardeux ne forcent pas le sens car ils ont été purifié et veulent montrer un idéal visé.  
+La mise en avant auto centré est justifié par mon expérience, pour montrer mon but, constater ou parce que les 2 poèmes sur Sylvain étaient le plus évident et facile pour mettre la performance de style et montrer une vision.  
+Pas besoin de mettre trop d’émotions, à vous de l’imaginer, la narration est nécessaire à l’imagination.  
 
-Musique
-On peut transformer mes poèmes en musique chantée ou instrumentale, Divine chine convient parfaitement surtout chantée en Chinois, Japonais, Coréen, Vietnamien, Thailandais… Joute de poèmes de deux fidèles pourrait être une chanson en duo qui se répond avec une finition ensemble sur les 2 derniers vers de la fin. 
+<ins>Musique</ins>  
+On peut transformer mes poèmes en musique chantée ou instrumentale, Divine chine convient parfaitement surtout chantée en Chinois, Japonais, Coréen, Vietnamien, Thailandais… Joute de poèmes de deux fidèles pourrait être une chanson en duo qui se répond avec une finition ensemble sur les 2 derniers vers de la fin.  
 
-Clip vidéo
-Faire des vidéos qui représentent tous les éléments mis dans mes poèmes sur les pays serait une bonne idée, aussi d’autres poèmes.
+<ins>Clip vidéo</ins>  
+Faire des vidéos qui représentent tous les éléments mis dans mes poèmes sur les pays serait une bonne idée, aussi d’autres poèmes.  
 
-Beauté
-Créér la beauté au paroxysme.
-Je ne mets pas de carpe koï bicolore dans mon jardin parfait car c’est gros, de couleur asymétrique et disgracieux, je préfère la truite fario qui est belle, sportive, symétrique mais moins visible de loin et seulement adapté aux eaux assez fraîches et claires.
+<ins>Beauté</ins>  
+Créer la beauté au paroxysme.  
+Je ne mets pas de carpe koï bicolore dans mon jardin parfait car c’est gros, de couleur asymétrique et disgracieux, je préfère la truite fario qui est belle, sportive, symétrique mais moins visible de loin et seulement adapté aux eaux assez fraîches et claires.  
 
-Spectacle
-Je peux chanter dans mon armure de tissu ou en beau costume de combattant Chinois en maniant deux bâtons en même temps où chaque extrémité est sublimée par un feu d’artifice attaché au bout des bâtons éclairés, en patinant serait bien aussi.
+<ins>Spectacle</ins>  
+Je peux chanter dans mon armure de tissu ou en beau costume de combattant Chinois en maniant deux bâtons en même temps où chaque extrémité est sublimée par un feu d’artifice attaché au bout des bâtons éclairés, en patinant serait bien aussi.  
 
-Moule perlière
-La seule moule de cette espèce que j’ai vu dans ma vie était au même endroit que les bulles de glace comme des perles d’eau, c’est ultra rare que cette moule fasse une perle.
+<ins>Moule perlière</ins>  
+La seule moule de cette espèce que j’ai vu dans ma vie était au même endroit que les bulles de glace comme des perles d’eau, c’est ultra rare que cette moule fasse une perle.  
 
-Ovni
-Pendant mon enfance depuis la fenêtre de ma chambre en plein jour, j’ai vu un ovni immobile argenté en forme de cylindre (cigare) avec 3 fenêtres carrées blanches pendant quelques dizaines de seconde, quand j’ai arrêté de regarder pour revenir sur sa vue, il avait disparu.
-Je pense qu’il devait faire environ une dizaine de mètres à une distance de plusieurs centaines de mètres.
+<ins>Ovni</ins>  
+Pendant mon enfance depuis la fenêtre de ma chambre en plein jour, j’ai vu un ovni immobile argenté en forme de cylindre (cigare) avec 3 fenêtres carrées blanches pendant quelques dizaines de seconde, quand j’ai arrêté de regarder pour revenir sur sa vue, il avait disparu.  
+Je pense qu’il devait faire environ une dizaine de mètres à une distance de plusieurs centaines de mètres.  
 
 
-Les 59 holorimes 
-du ninja
+**Les 59 holorimes  
+du ninja**  
 
-Manier les mots comme un ninja
-3 Records du monde
+Manier les mots comme un ninja  
+3 Records du monde  
 
-Les 59 holorimes 
-du ninja
+**Les 59 holorimes  
+du ninja**  
 
-Présentation
+**Présentation**  
 
-Mon nom en chinois est : Sēnlín Shuài Méilǐ (森林 帅 梅里).
-Sēnlín Shuài Méilǐ en numérologie des lettres :
-73+58+48= 179 :1+7+9=17 (chine), 1+7=8.
-2 fois le S du dragon forment le 8, M=3 (8 séparé en deux).
-La signification de mon nom et de mon prénom est beauté de la forêt (88). Forêt belle (森林 美丽) en chinois, c’est sēnlín měilì (en pinyin). Shuài (帅) veut aussi dire beau. M comme la montagne Meili (梅里, méilǐ) dans la province du Yunnan en Chine. 
-Shù (树) veut dire arbre, ài (爱), c’est aimer.
-Sēnměi Shuài (森美 帅:forêt agréable, beau) est mon nom en version courte pour abréger.
+Mon nom en chinois est : Sēnlín Shuài Méilǐ (森林 帅 梅里).  
+Sēnlín Shuài Méilǐ en numérologie des lettres :  
+73+58+48= 179 :1+7+9=17 (chine), 1+7=8.  
+2 fois le S du dragon forment le 8, M=3 (8 séparé en deux).  
+La signification de mon nom et de mon prénom est beauté de la forêt (88). Forêt belle (森林 美丽) en chinois, c’est sēnlín měilì (en pinyin). Shuài (帅) veut aussi dire beau. M comme la montagne Meili (梅里, méilǐ) dans la province du Yunnan en Chine.  
+Shù (树) veut dire arbre, ài (爱), c’est aimer.  
+Sēnměi Shuài (森美 帅:forêt agréable, beau) est mon nom en version courte pour abréger.  
 
-Je suis un esthète passionné de philosophie, poésie, nature, Kung-fu et de beaucoup d’autres choses…
+Je suis un esthète passionné de philosophie, poésie, nature, Kung-fu et de beaucoup d’autres choses…  
 
-Le jeu bonus à la lecture peut être de cacher l’un des paragraphes et de deviner l’autre paragraphe.
+Le jeu bonus à la lecture peut être de cacher l’un des paragraphes et de deviner l’autre paragraphe.  
 
-1. Le miroir de l’ombre vaincue Sylvain Meili (08/05/2026)
+**1. Le miroir de l’ombre vaincue** Sylvain Meili (08/05/2026)  
 
-Challenge : 24 holorimes en 24 h : Réalisé en moins de 21 heures.
-Challenge : 36 holorimes en 36h : Réalisé en 34 heures environ.
-Après 21h le 15/05/2026 jusqu’au 17/05/2026 à 7h, soit 36 poème en 34 h environ. 2 nuits blanches, dormi toute la fin des matinées.
-2. Se réveiller et se sauver (15/05/2026)
-3. Se défaire et construire (15/05/2026)
-4. Maniement du bâton et récupérer les voleurs (16/05/2026)
-5. Belles décorations (16/05/2026)
-6. Chapeau l’artiste et tourner la page (16/05/2026)
-7. Le temps du jeu (16/05/2026)
-8. Chemins antagonistes (16/05/2026)
-9. Une soirée pas comme l’autre (16/05/2026)
-10. Lola et le lapin (16/05/2026)
-11. La fumée et le parfum (16/05/2026)
-12. Cuisinier incompétent (16/05/2026)
-13. Rivière et pêcheur (16/05/2026)
-14. Marion, Marie et Emma (16/05/2026)
-15. Balade sans fumer (16/05/2026)
-16. Camping (16/05/2026)
-17. Fête et jeu de cartes (16/05/2026)
-18. Secret-aire (16/05/2026)
-19. Question : où suis-je ? (16/05/2026)
-20. Chargé de vie (16/05/2026)
-21. Nettoie après la danse et bois un thé (16/05/2026)
-22. Foot et coupe (16/05/2026)
-23. Le karaté est beau (16/05/2026)
-24. Un ninja élevé (16/05/2026)
-25. Trop de poids, manger des pois (16/05/2026)
-26. Billes (17/05/2026)
-27. Repos doré (17/05/2026)
-28. Piquant ou douceur (17/05/2026)
-29. Se protéger (17/05/2026)
-30. Jeux vidéo (17/05/2026)
+<ins>Challenge : 24 holorimes en 24 h</ins> : Réalisé en moins de 21 heures.  
+<ins>Challenge : 36 holorimes en 36h</ins> : Réalisé en 34 heures environ.  
+Après 21h le 15/05/2026 jusqu’au 17/05/2026 à 7h, soit 36 poème en 34 h environ. 2 nuits blanches, dormi toute la fin des matinées.  
+**2. Se réveiller et se sauver** (15/05/2026)  
+**3. Se défaire et construire** (15/05/2026)  
+**4. Maniement du bâton et récupérer les voleurs** (16/05/2026)  
+**5. Belles décorations** (16/05/2026)  
+**6. Chapeau l’artiste et tourner la page** (16/05/2026)  
+**7. Le temps du jeu** (16/05/2026)  
+**8. Chemins antagonistes** (16/05/2026)  
+**9. Une soirée pas comme l’autre** (16/05/2026)  
+**10. Lola et le lapin** (16/05/2026)  
+**11. La fumée et le parfum** (16/05/2026)  
+**12. Cuisinier incompétent** (16/05/2026)  
+**13. Rivière et pêcheur** (16/05/2026)  
+**14. Marion, Marie et Emma** (16/05/2026)  
+**15. Balade sans fumer** (16/05/2026)  
+**16. Camping** (16/05/2026)  
+**17. Fête et jeu de cartes** (16/05/2026)  
+**18. Secret-aire** (16/05/2026)  
+**19. Question** : où suis-je ? (16/05/2026)  
+**20. Chargé de vie** (16/05/2026)  
+**21. Nettoie après la danse et bois un thé** (16/05/2026)  
+**22. Foot et coupe** (16/05/2026)  
+**23. Le karaté est beau** (16/05/2026)  
+**24. Un ninja élevé** (16/05/2026)  
+**25. Trop de poids, manger des pois** (16/05/2026)  
+**26. Billes** (17/05/2026)  
+**27. Repos doré** (17/05/2026)  
+**28. Piquant ou douceur** (17/05/2026)  
+**29. Se protéger** (17/05/2026)  
+**30. Jeux vidéo** (17/05/2026)  
 
-Histoire de 31 à 36
-31. 2 voleurs et la pluie (17/05/2026)
-32. Une galère avant un bon vin (17/05/2026)
-33. Trop bu (17/05/2026)
-34. Nuit de sommeil (17/05/2026)
-35. Réveil (17/05/2026)
-36. Le karma (17/05/2026)
+<ins>Histoire de 31 à 36</ins>  
+**31. 2 voleurs et la pluie** (17/05/2026)  
+**32. Une galère avant un bon vin** (17/05/2026)  
+**33. Trop bu** (17/05/2026)  
+**34. Nuit de sommeil** (17/05/2026)  
+**35. Réveil** (17/05/2026)  
+**36. Le karma** (17/05/2026)  
 
-37. La récompense (17/05/2026)
-Fin du challenge
+**37. La récompense** (17/05/2026)  
+Fin du challenge  
 
-38. Sage ou passage (17/05/2026), Record du monde de longueur d’holorime.
-39. Nettoyer (18/05/2026)
-40. Monter (18/05/2026)
-41. Chute, écoute (18/05/2026)
-42. Les gueux (18/05/2026)
-43. Fleurs doubles (18/05/2026)
-44. Malin tendu (18/05/2026)
-45. Fourberies des bois (18/05/2026)
-46. Boxer comme un chat à Mardis gras (18/05/2026)
-47. Fleur sent mauvais (18/05/2026)
-48. Le pic creuse et le pic veille (18/05/2026)
-49. Holorimes en chaînes (18/05/2026), Record du monde de longueur d’holorimes en chaînes.
-50. Lola dans son bain (18/05/2026)
-51. Ricochet syllabique aléatoire direct (20/05/2026) 
-Mon invention.
-52. Triple holorime (20/05/2026), Record du monde de longueur en triple holorime.
-53. Etre comme l’eau qui ruse (21/05/2026)
-54. Le travail accélère la récompense (21/05/2026)
-55. L’arc-en-ciel brille en fin (21/05/2026)
-56. De l’eau est utile (23/05/2026)
-57. Cannes et canards (23/05/2026)
-58. Belle Anna et moi au jardin (23/05/2026)
-59. Rose : l’arc-en-ciel (23/05/2026)
+**38. Sage ou passage** (17/05/2026), <ins>Record du monde de longueur d’holorime</ins>.  
+**39. Nettoyer** (18/05/2026)  
+**40. Monter** (18/05/2026)  
+**41**. Chute, écoute (18/05/2026)  
+**42**. Les gueux (18/05/2026)  
+**43**. Fleurs doubles (18/05/2026)  
+**44**. Malin tendu (18/05/2026)  
+**45**. Fourberies des bois (18/05/2026)  
+**46**. Boxer comme un chat à Mardis gras (18/05/2026)  
+**47**. Fleur sent mauvais (18/05/2026)  
+**48**. Le pic creuse et le pic veille (18/05/2026)  
+**49**. Holorimes en chaînes (18/05/2026), <ins>Record du monde de longueur d’holorimes en chaînes</ins>.  
+**50. Lola dans son bain** (18/05/2026)  
+**51. Ricochet syllabique aléatoire direct** (20/05/2026)  
+<ins>Mon invention</ins>.  
+**52. Triple holorime** (20/05/2026), <ins>Record du monde de longueur en triple holorime</ins>.  
+**53. Être comme l’eau qui ruse** (21/05/2026)  
+**54. Le travail accélère la récompense** (21/05/2026)  
+**55. L’arc-en-ciel brille en fin** (21/05/2026)  
+**56. De l’eau est utile** (23/05/2026)  
+**57. Cannes et canards** (23/05/2026)  
+**58. Belle Anna et moi au jardin** (23/05/2026)  
+**59. Rose : l’arc-en-ciel** (23/05/2026)  
 
-Le miroir de l’ombre vaincue
+Le miroir de l’ombre vaincue  
 
-Pouvoir, concurrence d’idées qu’on persécuta, père du saint indigné, incompris, a bons dons, soupire l’indifférence générale consentie, (mère de Marie), je t’aime maman tirelire !, je sens ! (sourire), espoir fait gagner toujours à la fin des temps, secours attendus, remboursé enfin.
+Pouvoir, concurrence d’idées qu’on persécuta, père du saint indigné, incompris, a bons dons, soupire l’indifférence générale consentie, (mère de Marie), je t’aime maman tirelire !, je sens ! (sourire), espoir fait gagner toujours à la fin des temps, secours attendus, remboursé enfin.  
 
 «Poux, voir con, cul rance », dit des cons, « perds ces culs, t’as
- perdu seins », un dit,  nier, « un con », prie, abandon sous pire, lundi fait rance, gêné, râle, qu’on sentit, merde, marre, i !, jeté, me !, m’a menti !, relire, sous rires, jeu sans !, est ce poids refait gars nié tout jour à la faim des taons, se court à tant dû, rend bout, resait en fin.
+ perdu seins », un dit,  nier, « un con », prie, abandon sous pire, lundi fait rance, gêné, râle, qu’on sentit, merde, marre, i !, jeté, me !, m’a menti !, relire, sous rires, jeu sans !, est ce poids refait gars nié tout jour à la faim des taons, se court à tant dû, rend bout, resait en fin.  
 
-Sylvain Meili (08/05/2026, n°A1)
+Sylvain Meili (08/05/2026, n°A1)  
 
-Abrupt au 2ème paragraphe car obligé de faire coïncider sinon pas d’holorime.
+Abrupt au 2ème paragraphe car obligé de faire coïncider sinon pas d’holorime.  
 
-1. Persécuté par le pouvoir mais le bien et l’équilibre revient.
-2. En plus des fausses rumeurs et insultes, il perd ses chances d’avoir une copine mais à la fin en retrouve une.
-I et me sont des gémissements justifiés par marre et jeté.
+1. Persécuté par le pouvoir mais le bien et l’équilibre revient.  
+2. En plus des fausses rumeurs et insultes, il perd ses chances d’avoir une copine mais à la fin en retrouve une.  
+I et me sont des gémissements justifiés par marre et jeté.  
 
-Challenge : 24 holorimes en 24 h.
-Réalisé en moins de 21 heures.
-36 en 34 heures.
-Après 21h le 15/05/2026 jusqu’au 17/05/2026 à 7h, soit 36 poème en 34 h environ. 2 nuit blanches, dormi toute la fin des matinées.
+<ins>Challenge : 24 holorimes en 24 h/<ins>.  
+<ins>Réalisé en moins de 21 heures</ins>.  
+36 en 34 heures.  
+Après 21h le 15/05/2026 jusqu’au 17/05/2026 à 7h, soit 36 poème en 34 h environ. 2 nuit blanches, dormi toute la fin des matinées.  
 
 
-Se réveiller et se sauver
+Se réveiller et se sauver  
 
-Au lent pensant qui pense dans sa frénétique fontaine trouble sans effort, secours et renaît sens.
+Au lent pensant qui pense dans sa frénétique fontaine trouble sans effort, secours et renaît sens.  
 
-Aux lampes en sang qui pend, se dansa, freiné tique, fonte, haine, trou blessant est fort, se court. Hé! Renaissance. 
+Aux lampes en sang qui pend, se dansa, freiné tique, fonte, haine, trou blessant est fort, se court. Hé! Renaissance.  
 	
-Sylvain Meili (15/05/2026, n°A2)
+Sylvain Meili (15/05/2026, n°A2)  
 
 
-Se défaire et construire
+Se défaire et construire  
 
-Paillasson sert vent à laver, rabat, tire, rend poussière.
-Paille à son servant, ah là, verra bâtir en pousse hier.
+Paillasson sert vent à laver, rabat, tire, rend poussière.  
+Paille à son servant, ah là, verra bâtir en pousse hier.  
 
-Sylvain Meili (15/05/2026, n°A3)
+Sylvain Meili (15/05/2026, n°A3)  
 
 
-Maniement du bâton et récupérer les voleurs
+Maniement du bâton et récupérer les voleurs  
 
-Se promener là-bas, tailler à bâton, des sports, a dit que c’est bien voler en tournant tiges, t’es remis, néant vaincu rieusement.
+Se promener là-bas, tailler à bâton, des sports, a dit que c’est bien voler en tournant tiges, t’es remis, néant vaincu rieusement.  
 
-Ce pro, mener la bataille, et abattons des sporadiques? Ses biens volés, entourent nantis, jetez, terminé en vingt curieusement.
+Ce pro, mener la bataille, et abattons des sporadiques? Ses biens volés, entourent nantis, jetez, terminé en vingt curieusement.  
 
-Sylvain Meili (16/05/2026, n°A4)
+Sylvain Meili (16/05/2026, n°A4)  
 
 
-Belles décorations
+Belles décorations  
 
-J’aime la nature, des corridors avaient que son col lié des montées, la vue belle, aube, j’ai la félicité qu’on tend.
+J’aime la nature, des corridors avaient que son col lié des montées, la vue belle, aube, j’ai la félicité qu’on tend.  
 
-Gemmes! Lana tu redécore Idor avec son collier démonté, l’a vu, bel objet, la fée lit si t’es content.
+Gemmes! Lana tu redécore Idor avec son collier démonté, l’a vu, bel objet, la fée lit si t’es content.  
 
-Sylvain Meili (16/05/2026, n°A5)
+Sylvain Meili (16/05/2026, n°A5)  
 
 
-Chapeau l’artiste et tourner la page
+Chapeau l’artiste et tourner la page  
 
-Le chapeau de douce heure circulaire qu’on tend pour s’embellir, un poème pacifié des cœurs remangeant des vers, dicte pour l’état d’avoir dessous les histoires faites, ton sceau téléporté.
+Le chapeau de douce heure circulaire qu’on tend pour s’embellir, un poème pacifié des cœurs remangeant des vers, dicte pour l’état d’avoir dessous les histoires faites, ton sceau téléporté.  
 
-Le chat, peau de douceur, circule, l’air content pour 100 belles, lire impôts, aime pas s’y fier, d’écœurement, gens, des verdicts pour l’état, d’avoirs de sous, hisse toi! refêtons!, sautez!, les porter.
+Le chat, peau de douceur, circule, l’air content pour 100 belles, lire impôts, aime pas s’y fier, d’écœurement, gens, des verdicts pour l’état, d’avoirs de sous, hisse toi! refêtons!, sautez!, les porter.  
 
-Sylvain Meili (16/05/2026, n°A6)
+Sylvain Meili (16/05/2026, n°A6)  
 
 
-Le temps du jeu
+Le temps du jeu  
 
-Joue et balance toi, esprit d’amusement mena belle vie qu’on plie, mentalisait ces beautés vers champs en couleurs.
-Jouer et bal en ce toit, et ce prix : dame, muse, m’emmena, belle vit, complimenta, lisait, “c’est beau tes vers chantant“, cool heure.
+Joue et balance toi, esprit d’amusement mena belle vie qu’on plie, mentalisait ces beautés vers champs en couleurs.  
+Jouer et bal en ce toit, et ce prix : dame, muse, m’emmena, belle vit, complimenta, lisait, “c’est beau tes vers chantant“, cool heure.  
 
-Sylvain Meili (16/05/2026, n°A7)
+Sylvain Meili (16/05/2026, n°A7)  
 
 
-Chemins antagonistes
+Chemins antagonistes  
 
-Sous l’effort, je m’entraîne et franchis l’opulence, sans manque, mise, ère de or.
+Sous l’effort, je m’entraîne et franchis l’opulence, sans manque, mise, ère de or.  
 
-Sous les fort, je mens, traîne et franc chie, l’eau pue, lent se sent, mens, que misère, dehors.
+Sous les fort, je mens, traîne et franc chie, l’eau pue, lent se sent, mens, que misère, dehors.  
 
-Sylvain Meili (16/05/2026, n°A8)
+Sylvain Meili (16/05/2026, n°A8)  
 
 
-Une soirée pas comme l’autre
+Une soirée pas comme l’autre  
 
-Filmé, rideau, soir et regarder des pères rirent, la faim remplit.
-File mes rides, aux soirées, regard, dépérir, la fin rend plis.
+Filmé, rideau, soir et regarder des pères rirent, la faim remplit.  
+File mes rides, aux soirées, regard, dépérir, la fin rend plis.  
 
-Sylvain Meili (16/05/2026, n°A9)
+Sylvain Meili (16/05/2026, n°A9)  
 
 
-Lola et le lapin
+Lola et le lapin  
 
-Devant un geai, Lola peint son lapin.
-De vent un jet : l’eau, lapin : son, là : pin.
+Devant un geai, Lola peint son lapin.  
+De vent un jet : l’eau, lapin : son, là : pin.  
 
-Sylvain Meili (16/05/2026, n°A10)
+Sylvain Meili (16/05/2026, n°A10)  
 
 
-La fumée et le parfum
+La fumée et le parfum  
 
-Le rocher grand perd, son péché : grandir devant, au dos, rend par fumer.
+Le rocher grand perd, son péché : grandir devant, au dos, rend par fumer.  
 
-Le rot chez grand père, son pet chez grands dirent de vent odorant parfumé.
+Le rot chez grand père, son pet chez grands dirent de vent odorant parfumé.  
 
-Sylvain Meili (16/05/2026, n°A11)
+Sylvain Meili (16/05/2026, n°A11)  
 
 
-Cuisinier incompétent
+Cuisinier incompétent  
 
-Un con promis mais un con pète en ce mytho, nez sent.
-Hein! Compromis, mets incompétence, mitonner sans.
+Un con promis mais un con pète en ce mytho, nez sent.  
+Hein! Compromis, mets incompétence, mitonner sans.  
 
-Sylvain Meili (16/05/2026, n°A12)
+Sylvain Meili (16/05/2026, n°A12)  
 
 
-Rivière et pêcheur
+Rivière et pêcheur  
 
-Île rivière sépare des lits, cieux arborés, poissons de file est sentir danger.
+Île rivière sépare des lits, cieux arborés, poissons de file est sentir danger.  
 
-Il rit, vit, erre, ses parts, délicieux art bord est poids: sonde, filet s’en tire dans jet.
+Il rit, vit, erre, ses parts, délicieux art bord est poids: sonde, filet s’en tire dans jet.  
 
-Sylvain Meili (16/05/2026, n°A13)
+Sylvain Meili (16/05/2026, n°A13)  
 
 
-Marion, Marie et Emma
+Marion, Marie et Emma  
 
-Marion nette teint, Emma s’endort mais accourt.
-Marie, on éteint, Emma s’endormais, à court.
+Marion nette teint, Emma s’endort mais accourt.  
+Marie, on éteint, Emma s’endormait, à court.  
 
-Sylvain Meili (16/05/2026, n°A14)
+Sylvain Meili (16/05/2026, n°A14)  
 
 
-Balade sans fumer
+Balade sans fumer  
 
-Genêt parfumé décore, et ce pont dans Paris perdure rue Arc/paire.
-Je n’ai pas refumé, des correspondants parient, perdu Ruarc/Rupert.
+Genêt parfumé décore, et ce pont dans Paris perdure rue Arc/paire.  
+Je n’ai pas refumé, des correspondants parient, perdu Ruarc/Rupert.  
 
-Sylvain Meili (16/05/2026, n°A15)
+Sylvain Meili (16/05/2026, n°A15)  
 
 
-Camping 
+Camping  
 
-Sac à dos, par don, attend dans la tente de guet, rire.
-Sacqua dos, pardonna tant, dans l’attente de guérir.
+Sac à dos, par don, attend dans la tente de guet, rire.  
+Sacqua dos, pardonna tant, dans l’attente de guérir.  
 
-Sylvain Meili (16/05/2026, n°A16)
+Sylvain Meili (16/05/2026, n°A16)  
 
 
-Fête et jeu de cartes
+Fête et jeu de cartes  
 
-L’écart te fête le ventre, passe, gars nié.
-Les cartes faites, le vent trépasse, gagné.
+L’écart te fête le ventre, passe, gars nié.  
+Les cartes faites, le vent trépasse, gagné.  
 
-Sylvain Meili (16/05/2026, n°A17)
+Sylvain Meili (16/05/2026, n°A17)  
 
 
-Secret-aire
+Secret-aire  
 
-Dévoile Secret, air s’en va, le dingue, gaieté remis, néon allumé en fin.
+Dévoile Secret, air s’en va, le dingue, gaieté remis, néon allumé en fin.  
 
-Des voiles, secrétaire sent valdinguer, terminée, allume et enfin...
+Des voiles, secrétaire sent valdinguer, terminée, allume et enfin...  
 
-Sylvain Meili (16/05/2026, n°A18)
+Sylvain Meili (16/05/2026, n°A18)  
 
 
-Question : où suis-je ?
+Question : où suis-je ?  
 
-Forêt, pont, animal, pensées, geai, ces jars, daims.
-Faux, réponds Annie, mal pensé, j’ai : c’est jardin.
+Forêt, pont, animal, pensées, geai, ces jars, daims.  
+Faux, réponds Annie, mal pensé, j’ai : c’est jardin.  
 
-Sylvain Meili (16/05/2026, n°A19)
-Il faux poser possiblement la question a une fille appelé Annie, si elle répond faux, tu répète mais avec le ton de la 2ème phrase
+Sylvain Meili (16/05/2026, n°A19)  
+Il faux poser possiblement la question a une fille appelé Annie, si elle répond faux, tu répète mais avec le ton de la 2ème phrase  
 
 
-Chargé de vie
+Chargé de vie  
 
-Allant vers le château d’eau rechargé de bonne heure.
-A l’envers, le chat, tôt, dort chargé de bonheur.
+Allant vers le château d’eau rechargé de bonne heure.  
+A l’envers, le chat, tôt, dort chargé de bonheur.  
 
-Sylvain Meili (16/05/2026, n°A20)
+Sylvain Meili (16/05/2026, n°A20)  
 
 
-Nettoie après la danse et bois un thé
+Nettoie après la danse et bois un thé  
 
-Avec un ballet de danse, là chez salle thé.
-Avait qu’un balai dedans, se lâcher saleté.
+Avec un ballet de danse, là chez salle thé.  
+Avait qu’un balai dedans, se lâcher saleté.  
 
-Sylvain Meili (16/05/2026, n°A21)
+Sylvain Meili (16/05/2026, n°A21)  
 
 
-Foot et coupe
+Foot et coupe  
 
-Le football  est partagé, latine coupe et gâte haut.
-Le foot, bats le et par ta gélatine, couper gâteau.
+Le football  est partagé, latine coupe et gâte haut.  
+Le foot, bats le et par ta gélatine, couper gâteau.  
 
-Sylvain Meili (16/05/2026, n°A22)
+Sylvain Meili (16/05/2026, n°A22)  
 
 
-Le karaté est beau
+Le karaté est beau  
 
-Le karaté est beaucoup.
-Le cas raté haït beaux coups.
+Le karaté est beaucoup.  
+Le cas raté haït beaux coups.  
 	
-Sylvain Meili (16/05/2026, n°A23)
+Sylvain Meili (16/05/2026, n°A23)  
 
 
-Un ninja élevé
+Un ninja élevé  
 
-Le ninja met le kit et se faufile.
-Le nid, ne jamais le quitter, ce faux fil.
+Le ninja met le kit et se faufile.  
+Le nid, ne jamais le quitter, ce faux fil.  
 
-Sylvain Meili (16/05/2026, n°A24)
-
-
-Trop de poids, manger des pois
-
-Arrête, surpoids, son gras, se ment, en gros : 600 tours, nage, re pas.
-Arêtes sur poisson grassement, en grossissant, tournage repas.
-
-Sylvain Meili (16/05/2026, n°A25)
+Sylvain Meili (16/05/2026, n°A24)  
 
 
-Billes
+Trop de poids, manger des pois  
 
-A billes déroulent, le jeu ne ralentit, tube en glissant devant.
-Habille des roux, le jeune râlant titubant, glisse en 2 vents.
+Arrête, surpoids, son gras, se ment, en gros : 600 tours, nage, re pas.  
+Arêtes sur poisson grassement, en grossissant, tournage repas.  
 
-Sylvain Meili (17/05/2026, n°A26)
-
-
-Repos doré
-
-L’Orée y est de la victoire d’or, m’en allant vers trophée.
-L’Oreiller, de là vit que toi redormant, à l’envers trop fait.
-
-Sylvain Meili (17/05/2026, n°A27)
+Sylvain Meili (16/05/2026, n°A25)  
 
 
-Piquant ou douceur
+Billes  
 
-Se casser le verre, tue eux les moustiques et de poux, voir hurler.
-Ce cas, c’est le vertueux, les mousses, ticket de pouvoir, eu le relais.
+A billes déroulent, le jeu ne ralentit, tube en glissant devant.  
+Habille des roux, le jeune râlant titubant, glisse en 2 vents.  
 
-Sylvain Meili (17/05/2026, n°A28)
-
-
-Se protéger
-
-Forcer le loup? Barrer l’oiseau de bord d’ailes, émeu sauvé, soulagé, faux pas retiré, éclore.
-Fort, ces loubards, et loi : zoo de bordel, et me sauve, et sous l’âge, hé, faut partir et clore.
-
-Sylvain Meili (17/05/2026, n°A29)
+Sylvain Meili (17/05/2026, n°A26)  
 
 
-Jeux vidéo
+Repos doré  
+
+L’Orée y est de la victoire d’or, m’en allant vers trophée.  
+L’Oreiller, de là vit que toi redormant, à l’envers trop fait.  
+
+Sylvain Meili (17/05/2026, n°A27)  
+
+
+Piquant ou douceur  
+
+Se casser le verre, tue eux les moustiques et de poux, voir hurler.  
+Ce cas, c’est le vertueux, les mousses, ticket de pouvoir, eu le relais.  
+
+Sylvain Meili (17/05/2026, n°A28)  
+
+
+Se protéger  
+
+Forcer le loup? Barrer l’oiseau de bord d’ailes, émeu sauvé, soulagé, faux pas retiré, éclore.  
+Fort, ces loubards, et loi : zoo de bordel, et me sauve, et sous l’âge, hé, faut partir et clore.  
+
+Sylvain Meili (17/05/2026, n°A29)  
+
+
+Jeux vidéo  
 
 Acquérir démo de vaisseaux et terrasser, mesurer la bataille, jeu vidéo, idées hauts.
-Hacker, rire des mots, devaient sauter assez, mesures et là-bas : taille, je vis des hauts idéaux.
+Hacker, rire des mots, devaient sauter assez, mesures et là-bas : taille, je vis des hauts idéaux.  
 
-Sylvain Meili (17/05/2026, n°A30)
-
-
-Tentative de vol 
-(31 à 36)
+Sylvain Meili (17/05/2026, n°A30)  
 
 
-2 voleurs et la pluie
-
-Si lent, ce chapardeur, pas ce plus vieux.
-Silence, chat part, d’heures passent, pluvieux.
-
-Sylvain Meili (17/05/2026, n°A31)
-
-Une galère avant un bon vin
-
-S’il vainc ce bois, le vert s’accoutume, doit se carrer sa densité vers ce jardin.
-"Si le vin se boit, le verre ça coûte, tu me dois ce quart et ça, danse, cite et verse jarre, un".
-
-Sylvain Meili (17/05/2026, n°A32)
-
-Trop bu
-
-Jean trouve, là porté le saint, "t'étais parlant, fantasmant, bourré, laid".
-J’entrouve la porte et le sein tété par l’enfant, tassement, bourre et lait.
-
-Sylvain Meili (17/05/2026, n°A33)
-
-Nuit de sommeil
-
-Ennuis, saoulé, couvert, tu redors.
-En nuit, sous les couvertures, dort.
-
-Sylvain Meili (17/05/2026, n°A34)
-
-Réveil
-
-Pigeon roucoule, le moule, un nid chez Ostende l’avoua reprit.
-Pigeons, roue coule, le moulin niché au stand lavoir, prit.
-
-Sylvain Meili (17/05/2026, n°A35)
-
-Le karma
-
-L’or, ni hier, de lait se prit, en vain attendu, le quart m’a perdu, sans, à près, chut! 
-L’ornière de l’esprit, en vint à tant dû, le karma, perds du sang après chute.
-
-Sylvain Meili (17/05/2026, n°A36)
-
-Fin
+Tentative de vol  
+(31 à 36)  
 
 
-La récompense
+2 voleurs et la pluie  
 
-La concécration des cent vers l’or.
-Là, qu’on sait que ration descend vers Laure.
+Si lent, ce chapardeur, pas ce plus vieux.  
+Silence, chat part, d’heures passent, pluvieux.  
 
-Sylvain Meili (17/05/2026, n°A37)
+Sylvain Meili (17/05/2026, n°A31)  
+
+Une galère avant un bon vin  
+
+S’il vainc ce bois, le vert s’accoutume, doit se carrer sa densité vers ce jardin.  
+"Si le vin se boit, le verre ça coûte, tu me dois ce quart et ça, danse, cite et verse jarre, un".  
+
+Sylvain Meili (17/05/2026, n°A32)  
+
+Trop bu  
+
+Jean trouve, là porté le saint, "t'étais parlant, fantasmant, bourré, laid".  
+J’entrouve la porte et le sein tété par l’enfant, tassement, bourre et lait.  
+
+Sylvain Meili (17/05/2026, n°A33)  
+
+Nuit de sommeil  
+
+Ennuis, saoulé, couvert, tu redors.  
+En nuit, sous les couvertures, dort.  
+
+Sylvain Meili (17/05/2026, n°A34)  
+
+Réveil  
+
+Pigeon roucoule, le moule, un nid chez Ostende l’avoua reprit.  
+Pigeons, roue coule, le moulin niché au stand lavoir, prit.  
+
+Sylvain Meili (17/05/2026, n°A35)  
+
+Le karma  
+
+L’or, ni hier, de lait se prit, en vain attendu, le quart m’a perdu, sans, à près, chut!  
+L’ornière de l’esprit, en vint à tant dû, le karma, perds du sang après chute.  
+
+Sylvain Meili (17/05/2026, n°A36)  
+
+Fin  
 
 
-Sage ou passage
+La récompense  
 
-20, 100 météores en jetant sa traînée sur tout un ciel décore rarement, j’ai envie, viens, le passage des files encensent unanimement, duo de sons errent, narre et te personnifie, on a ces tirs pour ces levées contrées concomitants, avec alléchance projeté sur monts et rêves ailés triomphent à l’ère dorée où lanternes à venir demeurent et délices se renforcent et encore sonner vers ces regards des mets pris, laisse ce pot à restes à Sylvain, pose et lit là, Rose.
+La consécration des cent vers l’or.  
+Là, qu’on sait que ration descend vers Laure.  
 
-Vincent, mets tes oranges tant ça traîne, et surtout ainsi, elle décorera, remangez-en, Vivien le pas sage défile encens, une à Nîmes ment, du haut de son air n’arrête personne, ni Fiona s’étire pour s’élever contre et qu’on commit tant avait qu’aller chance se projeter, surmonter, révéler, trions, fallait redorer ou lent, terne avenir demeuré, délit se rend forcé en corps sonné, versé, regardé, mépris, l’espoir resta s’il vint poser un lilas rose.
+Sylvain Meili (17/05/2026, n°A37)  
 
-Sylvain Meili (17/05/2026), n°A38=n°74 de l’œuvre : 
-Les 75 poèmes codés du multivers
 
-Record du monde de longueur d’holorime narratif.
+Sage ou passage  
+
+20, 100 météores en jetant sa traînée sur tout un ciel décore rarement, j’ai envie, viens, le passage des files encensent unanimement, duo de sons errent, narre et te personnifie, on a ces tirs pour ces levées contrées concomitants, avec alléchance projeté sur monts et rêves ailés triomphent à l’ère dorée où lanternes à venir demeurent et délices se renforcent et encore sonner vers ces regards des mets pris, laisse ce pot à restes à Sylvain, pose et lit là, Rose.  
+
+Vincent, mets tes oranges tant ça traîne, et surtout ainsi, elle décorera, remangez-en, Vivien le pas sage défile encens, une à Nîmes ment, du haut de son air n’arrête personne, ni Fiona s’étire pour s’élever contre et qu’on commit tant avait qu’aller chance se projeter, surmonter, révéler, trions, fallait redorer ou lent, terne avenir demeuré, délit se rend forcé en corps sonné, versé, regardé, mépris, l’espoir resta s’il vint poser un lilas rose.  
+
+Sylvain Meili (17/05/2026), n°A38=n°74 de l’œuvre :  
+Les 75 poèmes codés du multivers  
+
+<ins>**Record du monde de longueur d’holorime narratif**</ins>.  
 Le pas (pied) sage ou le pas (pas être) sage : ça dépend des fois et du passage.
-Sage ou pas sage, la différence est le passage.
-17 : poème Divine Chine, 1+7+5+2+2+6=23 (23 poèmes sacrés), 2+3=5 : dragon.
-Le dragon chinois sacré. 
+Sage ou pas sage, la différence est le passage.  
+17 : poème Divine Chine, 1+7+5+2+2+6=23 (23 poèmes sacrés), 2+3=5 : dragon.  
+Le dragon chinois sacré.  
 
 
-Nettoyer
+Nettoyer  
 
-L’infirmier con te nettoie et chausse sur lui.
-L’un fit remit et compte nettoyer, chaussure luit.
+L’infirmier con te nettoie et chausse sur lui.  
+L’un fit remit et compte nettoyer, chaussure luit.  
 
-Sylvain Meili (18/05/2026, n°A39)
+Sylvain Meili (18/05/2026, n°A39)  
 
 
-Monter
+Monter  
 
-Sauteur mit un pagne et courra sur montée.
-Sceau, te remit un panier court, a su remonter.
+Sauteur mit un pagne et courra sur montée.  
+Sceau, te remit un panier court, a su remonter.  
 
-Sylvain Meili (18/05/2026, n°A40)
+Sylvain Meili (18/05/2026, n°A40)  
 
 
-Chute, écoute
+Chute, écoute  
 
-Là, chut !, dos courbé te ment.
-La chute d’eau court bêtement.
+Là, chut !, dos courbé te ment.  
+La chute d’eau court bêtement.  
 
-Sylvain Meili (18/05/2026, n°A41)
+Sylvain Meili (18/05/2026, n°A41)  
 
 
-Les gueux
+Les gueux  
 
-C’est qu’aller gueuler.
-S’est calé, gueux laid.
+C’est qu’aller gueuler.  
+S’est calé, gueux laid.  
 
-Sylvain Meili (18/05/2026, n°A42)
+Sylvain Meili (18/05/2026, n°A42)  
 
 
-Fleurs doubles
+Fleurs doubles  
 
-Ses fleurs, témérité vers ces bonheurs.
-C’est flirté, mérité, versé, bonheur.
+Ses fleurs, témérité vers ces bonheurs.  
+C’est flirté, mérité, versé, bonheur.  
 
-Sylvain Meili (18/05/2026, n°A43)
+Sylvain Meili (18/05/2026, n°A43)  
 
 
-Malin tendu
+Malin tendu  
 
-C’est chaud, chute manquée, rire secrètement.
-Ses chuchotements, quérir secret, te ment.
+C’est chaud, chute manquée, rire secrètement.  
+Ses chuchotements, quérir secret, te ment.  
 
-Sylvain Meili (18/05/2026, n°A44)
+Sylvain Meili (18/05/2026, n°A44)  
 
 
-Fourberies des bois
+Fourberies des bois  
 
-Fourbe rie, haut de sa robe, un si petit, j’en pense beau coup.
-Fourberies, au-deçà, Robin ainsi, Petit Jean panse beaucoup.
+Fourbe rie, haut de sa robe, un si petit, j’en pense beau coup.  
+Fourberies, au-deçà, Robin ainsi, Petit Jean panse beaucoup.  
 
-Sylvain Meili (18/05/2026, n°A45)
+Sylvain Meili (18/05/2026, n°A45)  
 
 
-Boxer comme un chat à Mardi gras
+Boxer comme un chat à Mardi gras  
 
-Un petit gris jouant alien, Hervé méca au mardi gras, se perdant, pas typé à côtes et chapeau, mangez.
-Un peu, Tigris joue, Ali énervé mets KO, m’a redit grâce, perd d’empathie (pet à côté), chat : pot mangé.
+Un petit gris jouant alien, Hervé méca au mardi gras, se perdant, pas typé à côtes et chapeau, mangez.  
+Un peu, Tigris joue, Ali énervé mets KO, m’a redit grâce, perd d’empathie (pet à côté), chat : pot mangé.  
 
-Sylvain Meili (18/05/2026, n°A46)
+Sylvain Meili (18/05/2026, n°A46)  
 
 
-Fleur sent mauvais
+Fleur sent mauvais  
 
-Circonspect, danger,  deux fleurs dotées dangerosité. Moins content, klaxonne, Saint Germain, sauvé cul, (drôle, rit).
-Cirque, con ce pet devant dans jet de fleurs d’eau, t’es dans jeu rose, hi ! témoins contents, claque sonne, singe gère main, sot vécu drôlerie.
+Circonspect, danger,  deux fleurs dotées dangerosité. Moins content, klaxonne, Saint Germain, sauvé cul, (drôle, rit).  
+Cirque, con ce pet devant dans jet de fleurs d’eau, t’es dans jeu rose, hi ! témoins contents, claque sonne, singe gère main, sot vécu drôlerie.  
 
-Sylvain Meili (18/05/2026, n°A47)
+Sylvain Meili (18/05/2026, n°A47)  
 
 
-Le pic creuse et le pic veille
+Le pic creuse et le pic veille  
 
-Le pic vert, peuplier vil âge décornu, cache et loge.
-Le pic vers peuple y est, village : des corps nus cachés logent.
+Le pic vert, peuplier vil âge décornu, cache et loge.  
+Le pic vers peuple y est, village : des corps nus cachés logent.  
 
-Sylvain Meili (18/05/2026, n°A48)
+Sylvain Meili (18/05/2026, n°A48)  
 
 
-Holorimes en chaînes
+**Holorimes en chaînes**  
 
-Voilà la saine scène : des dés, comme un brin brun, je reperds puis je repère le repaire où je peux plier le peuplier vert, un ver vers le verre du conte qui compte au sol les saules haut en eau et la toux du toutou, tout avec son pain qui se peint et le pin au cœur d’un chœur de chants d’un champs près de ton tonton avec un thon et l’avocat de l’avocat qui court la cour jusqu’à son cours de la mère du maire devant la mer qu’on voit près de la voie du bout en boue où un temps un taon me tend tant de coups dans mon cou dont le coût me pique vers le pic d’un saut de sot au sceau d’un seau, quand le camp me pose une pause en paix jusqu’à mon pet devant un geai près d’un jet d’eau pour mon dos pour mes maux, pas plus de mots car c’est le signe d’un cygne où je me sens sans mon sang, cent trop de fois à mon foie pour la foi de Foix.
+Voilà la saine scène : des dés, comme un brin brun, je reperds puis je repère le repaire où je peux plier le peuplier vert, un ver vers le verre du conte qui compte au sol les saules haut en eau et la toux du toutou, tout avec son pain qui se peint et le pin au cœur d’un chœur de chants d’un champs près de ton tonton avec un thon et l’avocat de l’avocat qui court la cour jusqu’à son cours de la mère du maire devant la mer qu’on voit près de la voie du bout en boue où un temps un taon me tend tant de coups dans mon cou dont le coût me pique vers le pic d’un saut de sot au sceau d’un seau, quand le camp me pose une pause en paix jusqu’à mon pet devant un geai près d’un jet d’eau pour mon dos pour mes maux, pas plus de mots car c’est le signe d’un cygne où je me sens sans mon sang, cent trop de fois à mon foie pour la foi de Foix.  
 
-Sylvain Meili (18/05/2026, n°A49)
+Sylvain Meili (18/05/2026, n°A49)  
 
-Mon invention : Holorimes en chaînes, seulement des mots de liaison entre les holorimes, sinon c’est trop facile et de la triche.
+Mon invention : <ins>Holorimes en chaînes</ins>, seulement des mots de liaison entre les holorimes, sinon c’est trop facile et de la triche.  
 
-Record du monde de longueur d’holorimes en chaînes d’où le même titre.
+**Record du monde de longueur d’holorimes en chaînes** d’où le même titre.  
 
 
-Lola dans son bain
+Lola dans son bain  
 
-Lola végète. 
-L’eau lave et jete.
+Lola végète.  
+L’eau lave et jete.  
 
-Sylvain Meili (18/05/2026, n°A50)
+Sylvain Meili (18/05/2026, n°A50)  
 
 
-Ricochet syllabique aléatoire direct
+**Ricochet syllabique aléatoire direct**  
 
-J’attends à temps, me tend tant de taons, ne t’en un tantinet, tante me tance tendrement, me ment à Mans, pas Clément : clef de do, Rémi : fa, au sol : moi, sur dos : dodo.
+J’attends à temps, me tend tant de taons, ne t’en un tantinet, tante me tance tendrement, me ment à Mans, pas Clément : clef de do, Rémi : fa, au sol : moi, sur dos : dodo.  
 
-Sylvain Meili (20/05/2026, n°A51)
+Sylvain Meili (20/05/2026, n°A51)  
 
-La fin du poème est libre
-Mon invention : Ricochet syllabique aléatoire direct : reprise du son d’une des syllabes du dernier mot d’un ensemble d’holorimes en chaînes ou d’une des syllabes du dernier mot d’un ensemble de rimes en chaînes pour faire la suite.
+La fin du poème est libre  
+Mon invention : <ins>Ricochet syllabique aléatoire direct</ins> : reprise du son d’une des syllabes du dernier mot d’un ensemble d’holorimes en chaînes ou d’une des syllabes du dernier mot d’un ensemble de rimes en chaînes pour faire la suite.  
 
 
-Triple holorime
+**Triple holorime**  
 
-Ver court, attends, repaire pin, boa vert, peau, sens maître sot, oh !
-Vers cour à temps, repère pain, boit verre, pot, sans mettre seau eau.
-Verre cours, à tant, reperds, peint bois vers Pau, cent mètres : saut haut.
+Ver court, attends, repaire pin, boa vert, peau, sens maître sot, oh !  
+Vers cour à temps, repère pain, boit verre, pot, sans mettre seau eau.  
+Verre cours, à tant, reperds, peint bois vers Pau, cent mètres : saut haut.  
 
-Sylvain Meili (20/05/2026, n°A52)
+Sylvain Meili (20/05/2026, n°A52)  
 
-Record du monde : 1er triple holorime inventé.
+**Record du monde** : <ins>1er triple holorime inventé</ins>.  
 
-Parfait jusqu’à pain, boa se prononce plus lentement pour séparer le o de a. Quand on met en général des virgules entre les syllabes de sons identiques, cela revient au même que le mot boa, on coupe le son sauf que boa et boit, le son se coupe brièvement entre o et a de boa donc ma triple holorime est valide à 100%.
-Seule la rapidité des sons est changée la plupart du temps, sans réel changement de prononciation, donc c’est valide.
-Ajout de peau pour rester dans la logique narrative.
+Parfait jusqu’à pain, boa se prononce plus lentement pour séparer le o de a. Quand on met en général des virgules entre les syllabes de sons identiques, cela revient au même que le mot boa, on coupe le son sauf que boa et boit, le son se coupe brièvement entre o et a de boa donc ma triple holorime est valide à 100%.  
+Seule la rapidité des sons est changée la plupart du temps, sans réel changement de prononciation, donc c’est valide.  
+Ajout de peau pour rester dans la logique narrative.  
 
 
-tre comme l’eau qui ruse
+Être comme l’eau qui ruse  
 
-Les arts martiaux, trie ton cerveau, esquive à foncer pile hôte.
-Lézard : marre si eau, tritons servent eau, est ce qui va fond, ces pilotes.
+Les arts martiaux, trie ton cerveau, esquive à foncer pile hôte.  
+Lézard : marre si eau, tritons servent eau, est ce qui va fond, ces pilotes.  
 
-Sylvain Meili (21/05/2026, n°A53)
+Sylvain Meili (21/05/2026, n°A53)  
 
 
-Le travail accélère la récompense
+Le travail accélère la récompense  
 
-La guitare de maître Sylvain, espoir attendu.
-Là, Gui tarde, mettre six levains est ce poids à tant dû.
+La guitare de maître Sylvain, espoir attendu.  
+Là, Gui tarde, mettre six levains est ce poids à tant dû.  
 
-Sylvain Meili (21/05/2026, n°A54)
+Sylvain Meili (21/05/2026, n°A54)  
 
 
-L’arc-en-ciel brille en fin
+L’arc-en-ciel brille en fin  
 
-L’arc-en-ciel vient l’esprit perdurant, les vies dansent là, prince est ce voilier salueur, et vit dame en lui.
-L’art, quand ? Si elle vit, un laisse prix, perdue rend l’évidence. La princesse voit lier sa lueur, évidemment lui.
+L’arc-en-ciel vient l’esprit perdurant, les vies dansent là, prince est ce voilier salueur, et vit dame en lui.  
+L’art, quand ? Si elle vit, un laisse prix, perdue rend l’évidence. La princesse voit lier sa lueur, évidemment lui.  
 
-Sylvain Meili (21/05/2026, n°A55)
+Sylvain Meili (21/05/2026, n°A55)  
 
 
-De l’eau est utile
+De l’eau est utile  
 
-A l’eau à temps vers cent pins laids.
-Halo à tant, versant peint, l’ai. 
-Allô, attends : verre sans pain, lait.
+A l’eau à temps vers cent pins laids.  
+Halo à tant, versant peint, l’ai.  
+Allô, attends : verre sans pain, lait.  
 
-Sylvain Meili (23/05/2026, n°A56)
+Sylvain Meili (23/05/2026, n°A56)  
 
 
-Cannes et canards
+Cannes et canards  
 
-Des mares et cannes à regarder à l’étang cheminer.
-Démarrer, canards regardent et allés tanches miner.
+Des mares et cannes à regarder à l’étang cheminer.  
+Démarrer, canards regardent et allés tanches miner.  
 
-Sylvain Meili (23/05/2026, n°A57)
+Sylvain Meili (23/05/2026, n°A57)  
 
 
-Belle Anna et moi au jardin.
+Belle Anna et moi au jardin  
 
-Anna, belles iront dès le mois de mai fleurir, venir héron de bonne heure.
-Annabelle, hirondelles, moi, de mes fleurs y revenir, airs, ondes, bonheurs.
+Anna, belles iront dès le mois de mai fleurir, venir héron de bonne heure.  
+Annabelle, hirondelles, moi, de mes fleurs y revenir, airs, ondes, bonheurs.  
 
-Sylvain Meili (23/05/2026, n°A58)
+Sylvain Meili (23/05/2026, n°A58)  
 
 
-Rose : l’arc-en-ciel
-Sonia, et ma Rose y est merveille en tenue, en cette cool heure.
-Sonne !, y a Emma, Rosie : émerveillante nuance sept couleurs.
+Rose : l’arc-en-ciel  
+Sonia, et ma Rose y est merveille en tenue, en cette cool heure.  
+Sonne !, y a Emma, Rosie : émerveillante nuance sept couleurs.  
 
-Sylvain Meili (23/052026, n°A59)
+Sylvain Meili (23/052026, n°A59)  
 
 
-Les 59 holorimes du ninja
-Bilan :
-2 types de poème inventé :
-Ricochet syllabique aléatoire direct
-Holorime en chaînes
-5 types
-Holorime simple
-Ricochet syllabique aléatoire direct
-dont 3 records du monde 
-Triple holorime
-Holorime narratif (déjà présent dans les 75 poèmes codés)
-Holorime en chaînes
+**Les 59 holorimes du ninja**  
+**Bilan** :  
+**2 types de poème inventé** :  
+<ins>Ricochet syllabique aléatoire direct</ins>  
+<ins>Holorime en chaînes</ins>  
+**5 types**  
+<ins>Holorime simple</ins>  
+<ins>Ricochet syllabique aléatoire direct</ins>  
+**dont 3 records du monde**  
+<ins>Triple holorime<ins>  
+<ins>Holorime narratif</ins> (déjà présent dans les 75 poèmes codés)  
+<ins>Holorime en chaînes</ins>  
 
 
-Poèmes libres
+**Poèmes libres**  
 
-Négociation de brocante
+Négociation de brocante  
 
-Le Marchand marchant, gardant galamment la super surenchère.
-Le Client clignotant indécis et incompris veut une remise reprise.
-Honnêtement hautement négociant, le nécessitant repart d’un bon regard.
+Le Marchand marchant, gardant galamment la super surenchère.  
+Le Client clignotant indécis et incompris veut une remise reprise.  
+Honnêtement hautement négociant, le nécessitant repart d’un bon regard.  
 
-Sylvain Meili (26/05/2026, n°B1)
+Sylvain Meili (26/05/2026, n°B1)  
 
-Mon invention : Rime pieds poings : reprise des 2 sons des 2 extrèmités d’un mot dans le mot suivant ou 3 mots après maximum pour la fluidité (mots de liaison non inclus comme : de, la, un, il, comme, près, dont, etc…).
+Mon invention : <ins>Rime pieds poings</ins> : reprise des 2 sons des 2 extrémités d’un mot dans le mot suivant ou 3 mots après maximum pour la fluidité (mots de liaison non inclus comme : de, la, un, il, comme, près, dont, etc…).  
 
 
-Fleurs
+Fleurs  
 
-Le jardin aux jasmins, une jacynthe, j’arrête  sur cette petite pétillante aux pétales suivant son périple.
+Le jardin aux jasmins, une jacinthe, j’arrête  sur cette petite pétillante aux pétales suivant son périple.  
 
-Sylvain Meili (26/05/2026, n°B2)
+Sylvain Meili (26/05/2026, n°B2)  
 
-Mon invention : Rime pieds poings nostalgique : précédente règle plus : obligation de récupérer une des 2 syllabes des extrémités précédentes pour changer de rime.
+Mon invention : <ins>Rime pieds poings nostalgique</ins> : précédente règle plus : obligation de récupérer une des 2 syllabes des extrémités précédentes pour changer de rime.  
 
 
-Le Jardin inspire le reflet
+Le Jardin inspire le reflet  
 
-La promenade au jardin devant la chute d’eau de l’étang est superbe.
-La limonade amenée en haut sur le banc de roses, cossu comme une perle.
-Sylvain Meili (27/05/2026, n°B3)
+La p<ins>ro</ins>me<ins>nade</ins> au jardin devant la chute d’eau de l’ét<ins>ang</ins> est <ins>super</ins>b<ins>e</ins>.  
+La limo<ins>nade</ins> amenée en <ins>haut</ins> sur le b<ins>anc</ins> de <ins>ro</ins>ses, co<ins>ssu</ins> comme une <ins>per</ins>l<ins>e</ins>.  
 
-Mon invention : Rime en demi Miroir phonétique  ou + totale (en comptant les mots de liaison): reprendre la moitié des sons de la ligne précédente dans l’ordre que l’on veut, mots de liaison non inclus, si il y a 9 syllabes, 4 sur 9 est la limite autorisée à 1 près ou la moitié des lettres à une près, ne pas répéter les mêmes mots sauf liaison comme de, la, un, il, comme, près, dont, etc… 
-1 mot supplémentaire ou déficitaire autorisé sur la 2ème ligne, pas plus.
+Sylvain Meili (27/05/2026, n°B3)  
 
-1ère ligne : 18 lettres cueillies et 16 lettres laissées, 6 mots.
-14 syllabes : 6 + 2 x un demi : e et ro = 7.
-2ème ligne : 20 lettres cueillies et 18 lettres laissées, 7 mots.
-15 syllabes : 6 + 2 x 1 demi : anc et e = 7.
-Bilan : réussite 50 % à au moins 1 près en lettre, syllabe ou mot.
+Mon invention : <ins>Rime en demi Miroir phonétique</ins> ou + totale (en comptant les mots de liaison): reprendre la moitié des sons de la ligne précédente dans l’ordre que l’on veut, mots de liaison non inclus, si il y a 9 syllabes, 4 sur 9 est la limite autorisée à 1 près ou la moitié des lettres à une près, ne pas répéter les mêmes mots sauf liaison comme de, la, un, il, comme, près, dont, etc…   
+1 mot supplémentaire ou déficitaire autorisé sur la 2ème ligne, pas plus.  
 
+1ère ligne : 18 lettres cueillies et 16 lettres laissées, 6 mots.  
+14 syllabes : 6 + 2 x un demi : e et ro = 7.  
+2ème ligne : 20 lettres cueillies et 18 lettres laissées, 7 mots.  
+15 syllabes : 6 + 2 x 1 demi : anc et e = 7.  
+Bilan : réussite 50 % à au moins 1 près en lettre, syllabe ou mot.  
 
-Mission divine
 
-Je cours dans la vie de ma couronne qui n’a pas menti.
-Le cours de l’eau est limpide comme mes pensées.
-Mes pensées guident le monde désorienté.
-J’oriente le cheminement le plus optimisé.
-L’optimisme est de consacré un monde meilleur.
-Le meilleur artiste est la synthèse de la technologie et de la nature.
-Transformer l’univers pour que mes idées soient essaimées de richesse.
-L’inspiration de l’artiste inspire les graines polennisées.
-Pour polir les pétales rugueux de l’ignorance.
-Des couleurs sentant l’harmonie en musique.
-Pour la jouissance de la vie dans tous ses aspects.
-Parcourant l’univers pour élever la création.
+Mission divine  
+Je cours dans la vie de ma couronne qui n’a pas menti.  
+Le cours de l’eau est limpide comme mes pensées.  
+Mes pensées guident le monde désorienté.  
+J’oriente le cheminement le plus optimisé.  
+L’optimisme est de consacré un monde meilleur.  
+Le meilleur artiste est la synthèse de la technologie et de la nature.  
+Transformer l’univers pour que mes idées soient essaimées de richesse.  
+L’inspiration de l’artiste inspire les graines pollinisées.  
+Pour polir les pétales rugueux de l’ignorance.  
+Des couleurs sentant l’harmonie en musique.  
+Pour la jouissance de la vie dans tous ses aspects.  
+Parcourant l’univers pour élever la création.  
 
-Sylvain Meili (mai 2026 : avant les 24 holorimes, n°b3.)
+Sylvain Meili (mai 2026 : avant les 24 holorimes, n°b3.)  
 
-Anadiplose : 2,3 et 5, 6.
-Rime en écho dérivative : 3,4 et 4,5.
-Rime en écho phonétique à distance : 8, 9 polennisées, polir.
-Prose
+Anadiplose : 2,3 et 5, 6.  
+Rime en écho dérivative : 3,4 et 4,5.  
+Rime en écho phonétique à distance : 8, 9 pollinisées, polir.  
+Prose  
 
 
-Poèmes libres
+**Poèmes libres**  
 
-Bilan : 4
-3 types de poème inventés
-Rime pieds poings
-Rime pieds poings nostalgique
-Rime en demi Miroir phonétique  ou + totale (variante non comptée en invention mais peut se considérer comme invention supplémentaire).
+**Bilan** : 4  
+**3 types de poème inventés**  
+<ins>Rime pieds poings</ins>  
+<ins>Rime pieds poings nostalgique</ins>  
+<ins>Rime en demi Miroir phonétique</ins> ou + totale (variante non comptée en invention mais peut se considérer comme invention supplémentaire).  
 
-3 types de rime classique en plus
-Anadiplose, Rime dérivative en écho, Rime en écho phonétique à distance.
+**3 types de rime classique en plus**  
+<ins>Anadiplose</ins>, <ins>Rime dérivative en écho</ins>, <ins>Rime en écho phonétique à distance</ins>.  
 
 
-Bilan général de poésie
+**Bilan général de poésie**  
 
-137 poèmes
-43 types de poèmes 
-21 types de poèmes inventés (voir peut-être 23)
-Si je compte le triple holorime avec sa ligne entière en triple, puis l’holorime narratif ou il y a plus de 2 lignes continues de chaque paragraphe, où je n’ai pas triché et ayant été le seul à les concrétiser, cela fait 23 inventions.
-5 records du monde
-Nombre de types de poème inventés : 21 (peut-être 23)
-Triple holorimes le plus long
-Holorimes en chaînes le plus long
-Holorime narratif le plus long
-Poème le plus complexe en contraintes et en type de contraintes de moins de 468 lettres et moins de 10 lignes (9)
+**137 poèmes**  
+**43 types de poèmes**  
+**21 types de poèmes inventés** (voir peut-être 23)  
+Si je compte le triple holorime avec sa ligne entière en triple, puis l’holorime narratif ou il y a plus de 2 lignes continues de chaque paragraphe, où je n’ai pas triché et ayant été le seul à les concrétiser, cela fait 23 inventions.  
+**5 records du monde**  
+<ins>Nombre de types de poème inventés</ins> : 21 (peut-être 23)  
+<ins>Triple holorimes le plus long</ins>  
+<ins>Holorimes en chaînes le plus long</ins>  
+<ins>Holorime narratif le plus long</ins>  
+<ins>Poème le plus complexe en contraintes et en type de contraintes de moins de 468 lettres et moins de 10 lignes</ins> (9)  
 
-Et autres records potentiels non comptabilisés…
-Les meilleurs poèmes sur les thèmes, ex : chute d’eau, rivière, forêt, bonsaï, épicéa, jardin, patinage, pays, Kung-fu…
+Et autres records potentiels non comptabilisés…  
+Les meilleurs poèmes sur les thèmes, ex : chute d’eau, rivière, forêt, bonsaï, épicéa, jardin, patinage, pays, Kung-fu…  
+
+**Décodage des 23 poèmes sacrés**  
+
+Des chiffres symboliques et des chiffres de la somme  
+des lettres des titres des poèmes.  
+
+**1 : Ma petite rivière** (2020). Le 1 est le chemin de la rivière.  
+**2 : Belles chutes d’eau** (2020). L’eau qui tombe a la forme d’un 2.  
+**3 : La truite fario** (2019). Deux truites courbées ensemble forment un 3.  
+**4 : Le chat parfait** (2019). Le chat a 4 pattes. 4.  
+**5 : La beauté asiatique** (2019). Le 5 est la métaphore du dragon féminin.  
+<ins>Rime des dragons Chinois</ins> : mon invention, 181 : 8 fois le S du dragon en début de vers. 169 signifie 1 couple : 9 est l’homme, 6 est la femme.  
+**6 : Forêt impériale** (2020). Le 6 forme le F et le o qui fusionnent. 8 : un rond pour les racines, un rond pour la boule de l’arbre.  
+**7 : Songes des huit dragons du jardin de l’empereur** (2019). Songes est un synonyme de rêve représenté par le r qui est un 7 inversé. 5.  
+**8 : 383. Le jardin parfait ne peut se séparer de sa montagne** (2014). Le jardin est gardé par les 8 dragons.  Symbolisé par 383, proverbe en poème.  
+**9 : Empereur pour princesse ?** (2020). Le 9 est le chiffre de l’empereur.  Princesse=108.  
+**10 : La victoire retrouvée** (2020). 10 est égal à victoire et perfection.  
+**11 : Joute de poèmes de deux fidèles** (2020). Deux personnes sont 1+1.  
+**12 : Éducation** (2019). 1 enfant + les 2 parents.  
+**13 : Une journée idéale en famille** (2019). 1+3=4, une famille de 4.  
+**14 : La mort, le renouveau dans l’au-delà et les 4 saisons** (2019). 14 : Symbole du passage de 1 personne dans la porte de l’au-delà formée de 4 côtés.  
+**15 : Poème d’un empereur à sa déesse** (2020). 5 est le dragon.  
+**16 : Poème d’une déesse à son empereur** (2020). 6 est la femme.  
+**17 : Divine Chine** (2020). 1+7=8, les 8 dragons qui gardent la chine. 63+39, pile+face=33 : couple, 69 : femme et homme.  
+**18 : Le Kung-fu légendaire** (2020). Les 18 armes légendaires du Kung-fu. Mon invention de la <ins>double rime</ins> dans un vers. 177 = 15 = un dragon.  
+**19 : Divin Japon** (6 juin 2021). Artificielle Intelligence = 19 : robots du japon. 
+**20 : Divine Corée** (11/12 juin 2021). 20 : vingt, la première lettre est le V comme vague de la Culture coréenne.  
+**21 : Divine France** (16 juin 2021). 21 = aimer toi : pays de naissance.  
+120 : inversé 021.  
+**22 : Métaphore du cycle de la vie** (2020). 2+2=4 : poème caché. Il reprend des mots des titres des poèmes 1 à 14, mon invention : <ins>poème impérial</ins>.  
+4ème dimension.  
+**23 : Divin Vietnam** (22/23 février 2022). 2+3=5 : dernier dragon réuni avec les autres. Souhait : code VIETNAM : Vie Illuminée Et Toujours Nirvana Avec Merveilles. 5ème dimension.  
+
+
+En faisant la symétrie, en arrondissant les traits à partir de 2019, cela fait un chapeau chinois rond horizontal à dôme circulaire.  
+
+Chapeau l’artiste.  
 
 
 
