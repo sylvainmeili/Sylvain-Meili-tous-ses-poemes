@@ -401,18 +401,18 @@ Empereur pour princesse ?
 
 Il faut être similaire,  
 ou complémentaire.  
-<ins>Comme la belle grimpante fleurie,  
-qui s’enlace à son pin de nuages d’aiguilles</ins>.  
+*Comme la belle grimpante fleurie*,  
+*qui s’enlace à son pin de nuages d’aiguilles*.  
 Il faut descendre de sa branche et de ses songes,  
 pour que le rêve ne soit pas un mensonge.  
-<ins>Capter les étoiles,  
-et envoyer les lucioles</ins>.  
+*Capter les étoiles*,  
+*et envoyer les lucioles*.  
 Tant d’années d’efforts,  
 qui laissent attendre le réconfort.  
 J’ai la beauté, du talent, et de la gentillesse,  
 elles sont aveuglées et à côté passent sans cesse.  
-<ins>Le nénuphar reste dans sa boue,  
-mais fleurit encore à la portée du vent</ins>.  
+*Le nénuphar reste dans sa boue*,  
+*mais fleurit encore à la portée du vent*.  
 Pourtant généreux en expériences,  
 elles laissent passer leurs chances.  
 Jugeant trop vite,  
@@ -513,10 +513,10 @@ Je suis de plus en plus fort,
 comme de l’or.  
 Je suis le beau au bois dormant,  
 qui veut être sauvé dans son plan.  
-<ins>Ce jour sera où la princesse sera percée,  
-par la clarté des rayons.  
-Où le grand nuage doré,  
-captera sa brume d’argent métamorphosée</ins>.  
+*Ce jour sera où la princesse sera percée*,  
+*par la clarté des rayons*.  
+*Où le grand nuage doré*,  
+*captera sa brume d’argent métamorphosée*.  
 Elle est où la princesse,  
 qui saura reconnaître ma sagesse ?  
 
