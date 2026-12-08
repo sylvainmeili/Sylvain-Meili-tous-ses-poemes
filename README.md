@@ -1317,7 +1317,7 @@ Le jardin impérial Genyue
 Représenter le rêve : un aperçu du paradis, et les relier par la porte des deux mondes.  
 Sous les 4 saisons tournoyantes de la nature, de la beauté des éléments de l’eau miroitante, la terre nourricière, des minéraux qui élèvent la montagne et la vie, les végétaux qui habillent le monde, les animaux qui nous accompagnent et des hommes et femmes qui sont les plus grands créateurs.  
 
-Au nord est de la cité impériale de 2km2 est le songe idéalisé.  
+Au nord est de la cité impériale de 2 km2 est le songe idéalisé.  
 Le tour extérieur est de plus de 3 km, environ 50 ha, plus long de 2 fois la largeur vers le nord.  
 Le plus haut pic du grand envol Lifēng est surmonté d’un pavillon à 2 étages, octogonal au toit vert, colonnes rouges et rambardes en marbre blanc. 4 portes des 4 directions.  
 108 pics qui sont comme des princesses admirées,  
