@@ -2565,8 +2565,7 @@ Le miroir de l’ombre vaincue
 
 Pouvoir, concurrence d’idées qu’on persécuta, père du saint indigné, incompris, a bons dons, soupire l’indifférence générale consentie, (mère de Marie), je t’aime maman tirelire !, je sens ! (sourire), espoir fait gagner toujours à la fin des temps, secours attendus, remboursé enfin.  
 
-«Poux, voir con, cul rance », dit des cons, « perds ces culs, t’as
- perdu seins », un dit,  nier, « un con », prie, abandon sous pire, lundi fait rance, gêné, râle, qu’on sentit, merde, marre, i !, jeté, me !, m’a menti !, relire, sous rires, jeu sans !, est ce poids refait gars nié tout jour à la faim des taons, se court à tant dû, rend bout, resait en fin.  
+«Poux, voir con, cul rance », dit des cons, « perds ces culs, t’as perdu seins », un dit,  nier, « un con », prie, abandon sous pire, lundi fait rance, gêné, râle, qu’on sentit, merde, marre, i !, jeté, me !, m’a menti !, relire, sous rires, jeu sans !, est ce poids refait gars nié tout jour à la faim des taons, se court à tant dû, rend bout, resait en fin.  
 
 Sylvain Meili (08/05/2026, n°A1)  
 
@@ -2962,7 +2961,7 @@ Sylvain Meili (18/05/2026, n°A46)
 
 Fleur sent mauvais  
 
-Circonspect, danger,  deux fleurs dotées dangerosité. Moins content, klaxonne, Saint Germain, sauvé cul, (drôle, rit).  
+Circonspect, danger, deux fleurs dotées dangerosité. Moins content, klaxonne, Saint Germain, sauvé cul, (drôle, rit).  
 Cirque, con ce pet devant dans jet de fleurs d’eau, t’es dans jeu rose, hi ! témoins contents, claque sonne, singe gère main, sot vécu drôlerie.  
 
 Sylvain Meili (18/05/2026, n°A47)  
