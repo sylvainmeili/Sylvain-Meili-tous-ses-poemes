@@ -372,7 +372,7 @@ A l’hiver, l’étang se pare de fleurs de glace, fils et bulles de glace, dis
 La grenouille anime la mare d’un concert.  
 La chute d’eau joue de sa douce mélodie.  
 Les oiseaux chantent sur le cerisier rose de fleurs.  
-Le roseau danse au grès du vent.  
+Le roseau danse au gré du vent.  
 Le plus beau poisson qu’est la truite fario est là dans l’eau cristalline, le héron et le martin pécheur l’admire sur leur perchoir.  
 Le tapis de mousse étale sa douceur.  
 L’humidité côtoie le sec.  
