@@ -2459,7 +2459,7 @@ Ne pas sanctionner sans preuves, manquer d’explication sur une chose ne témoi
 
 Une note globale doit être pondérée face à des critères qui enferment dans des coches à faire alors que le but de chaque poème est différent d’une appréciation globale, la moyenne des notes par exemple : cohérence, originalité, philosophie, image, vérité, émotion, beauté, technique, diversité, utilité est plus facile à associer à un ensemble de poèmes que chacun prit de manière isolé.   
 La note globale faite à partir de la moyenne des notes des poèmes n’est pas assez objective car l’ensemble de l’œuvre pourra cocher plus de qualités réunies qu’une moyenne.  
-L’ensemble élève la moyenne des qualités isolés.  
+L’ensemble élève la moyenne des qualités isolées.  
 
 <ins>Musique</ins>  
 On peut transformer mes poèmes en musique chantée ou instrumentale, Divine chine convient parfaitement surtout chantée en Chinois, Japonais, Coréen, Vietnamien, Thailandais… Joute de poèmes de deux fidèles pourrait être une chanson en duo qui se répond avec une finition ensemble sur les 2 derniers vers de la fin.  
