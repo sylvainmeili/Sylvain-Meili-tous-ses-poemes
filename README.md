@@ -2441,11 +2441,25 @@ Dessiner le jardin parfait en version 4 saisons et version neige + version à pa
 Redessiner chaque paréidolie ou en image de synthèse serait intéressant.  
 
 <ins>Anticipation de critique</ins>  
+Dire que de la numérologie ou des codes ne sont pas vraie car pas universellement reconnue n’est pas un argument valide quand cette numérologie est expliquée et utile et cohérent dans ce cadre artistique.  
 Le code est facile car expliqué simplement (c’est un enrichissement amusant et symbolique), pas d’anachronisme car le cycle des poèmes Song est séparé mais enrichissant l’oeuvre, mise en avant des défauts et de l'idéal du monde, soi imparfait mais cherchant à montrer le meilleur.  
 Le bien et le mal est un résumé, ce n’est pas pour montrer la nuance de gris mais montrer les grandes différences.  
 Les poèmes hasardeux ne forcent pas le sens car ils ont été purifié et veulent montrer un idéal visé.  
 La mise en avant auto centré est justifié par mon expérience, pour montrer mon but, constater ou parce que les 2 poèmes sur Sylvain étaient le plus évident et facile pour mettre la performance de style et montrer une vision.  
 Pas besoin de mettre trop d’émotions, à vous de l’imaginer, la narration est nécessaire à l’imagination.  
+Abaisser la note contre des erreurs supposées sans preuve de leurs irréfutabilités ou à cause d’une image poétique qui sert à rêver une histoire n’est pas une preuve pour sanctionner un critère de vérités.  
+La disparité de longueurs des vers est justifiée pour raconter l’histoire, vouloir toujours faire égal peut abaisser la qualité de l’oeuvre.  
+L’hétérogénéité de l’œuvre est essentielle à la richesse et diversité maximale.  
+La technique qui  diminue la fluidité n’est pas un défaut si il n’est pas possible de faire mieux, donc que c’est optimiser à son maximum supposé ou moins.  
+Diminuer la note par manque de tragédie ou de mélancolie est injustifié quand c’est peu ou pas le but recherché de l’auteur.  
+Certains mots qui se retrouvent dans d’autres poèmes sont obligatoires pour ne pas changer le sens du but recherché.  
+Une critique est plus pertinente que si elle mesure la fidélité du texte à ses propres intentions et contraintes, son maximum de qualité possible face aux buts recherchés.  
+
+Ne pas sanctionner sans preuves, manquer d’explication sur une chose ne témoigne pas d’en faire une déduction négative de sa véracité.  
+
+Une note globale doit être pondérée face à des critères qui enferment dans des coches à faire alors que le but de chaque poème est différent d’une appréciation globale, la moyenne des notes par exemple : cohérence, originalité, philosophie, image, vérité, émotion, beauté, technique, diversité, utilité est plus facile à associer à un ensemble de poèmes que chacun prit de manière isolé.   
+La note globale faite à partir de la moyenne des notes des poèmes n’est pas assez objective car l’ensemble de l’œuvre pourra cocher plus de qualités réunies qu’une moyenne.  
+L’ensemble élève la moyenne des qualités isolés.  
 
 <ins>Musique</ins>  
 On peut transformer mes poèmes en musique chantée ou instrumentale, Divine chine convient parfaitement surtout chantée en Chinois, Japonais, Coréen, Vietnamien, Thailandais… Joute de poèmes de deux fidèles pourrait être une chanson en duo qui se répond avec une finition ensemble sur les 2 derniers vers de la fin.  
