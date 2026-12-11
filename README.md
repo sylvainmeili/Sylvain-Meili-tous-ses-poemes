@@ -2293,7 +2293,7 @@ Chaque poème est codé par son chiffre et a un peu de leçon philosophique.
 **2014**. (1), 8 : Le jardin parfait ne peut se séparer de sa montagne.  
 **2019**. (7), 3 : La truite fario, 4 : Le chat parfait, 5 : La beauté asiatique, 7 : Songes des huit dragons du jardin de l’empereur, 12 : Éducation, 13 : Une journée idéale en famille, 14 : La mort, le renouveau dans l’au-delà et les 4 saisons.  
 **2020**. (11), 1 : Ma petite rivière, 2 : Belles chutes d’eau, 6 : Forêt impériale, 9 : Empereur pour princesse ?, 10 : La victoire retrouvée, 11 : Joute de poèmes de deux fidèles, 15 : Poème d’un empereur à sa déesse, 16 : Poème d’une déesse à son empereur 17 : Divine Chine, 18 : Le Kung-fu légendaire, 22 : Métaphore du cycle de la vie.  
-**2021**. (3), 19 : Divine Corée, 20 : Divin Japon, 21 Divine France.  
+**2021**. (3), 19 : Divin Japon, 20 : Divine Corée, 21 Divine France.  
 **2022**. (6), 23 : Divin Vietnam (22 et 23/02), 24 : L’épicéa impérial dans son pré (09/11), 26 : Bambou impérial (13/11), 27 : Promenade avec sa divine (17/11), 28 : Partenaires de vie (19/11), 33 : L’empereur Sylvain (03/11).  
 **2023**. (6), 25 : Noël sous la neige (02/07), 31 : Cueillir la beauté des saisons : printemps, été, automne, hiver (12/07), 29 : Les jolis oiseaux du village (13/07), 30 : La maison en pierres (13/07), 32 : L’eau vivante (16/07), 34 : Le duo des merveilles (28/09).  
 **2024**. (5), 35 : L’or impérial (07/06), 36 : Le dragon Chinois (07/06), 37 : Hymne de la victoire de la Terre, Libertés d’un monde meilleur (07/06). 38 : Vacances utopiques au jardin (12/10), 39 : Le monde fantastique enchanté (19/12).  
