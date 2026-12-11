@@ -1302,7 +1302,7 @@ Sylvain Meili (10 novembre 2025 : n°46)
 **9  poèmes codés**  
 sous chapitre : la dynastie Song  
 
-**47 : Le jardin impérial Genyue**. (prose et 10 rimes suivie) 4+7=11, 238 (2 : couple de tout ce qui existe)  
+**47 : Le jardin impérial Genyue**. (prose et 12 rimes suivie) 4+7=11, 238 (2 : couple de tout ce qui existe)  
 **48 : Éducation de la famille** (anaphore) 4+8=12 (3), 172  
 **49 : Vacance des enfants à la fête des bateaux dragon** (prose) 4+9=13 (4 : famille)  
 **50 : Rocher dragon et fleurs de pierres** (rimes suivies) 5, 331  
